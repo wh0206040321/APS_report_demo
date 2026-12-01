@@ -1003,6 +1003,7 @@ class TestSModulePage:
         assert len(ele) == 1
         # 新增应用
         module.click_button(f'(//span[text()="应用管理"])[1]')
+        sleep(2)
         module.right_refresh('应用管理')
         name = "1新增应用2"
         apps.select_input(name)
@@ -1511,6 +1512,7 @@ class TestSModulePage:
         module.click_button('//div[div[span[text()=" 模块代码"]]]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         eles = module.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
         eles = [ele.text for ele in eles]
         module.right_refresh('模块管理')

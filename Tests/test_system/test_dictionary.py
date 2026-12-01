@@ -289,6 +289,7 @@ class TestSDictionaryPage:
     #     dictionary.click_button('//div[div[span[text()=" 键"]]]//input')
     #     sleep(1)
     #     ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
     #     eles = dictionary.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[3]')
     #     eles = [ele.text for ele in eles]
     #     dictionary.right_refresh('字典')

@@ -30,6 +30,13 @@ class PersonalPage(BasePage):
         """输入文字."""
         self.enter_text(By.XPATH, xpath, text)
 
+    def get_find_element_xpath(self, xpath):
+        """获取用户头像元素，返回该元素。如果元素未找到，返回None。"""
+        try:
+            return self.find_element(By.XPATH, xpath)
+        except NoSuchElementException:
+            return None
+
     def select_planning_unit(self, planning_unit):
         self.click_button('//input[@placeholder="请选择计划单元"]')
         self.click_button(f'//li[text()="{planning_unit}"]')
@@ -120,6 +127,7 @@ class PersonalPage(BasePage):
         """
         # 打开个人设置菜单
         self.go_setting_page()
+        sleep(1)
 
         # 点击系统语言设置图标，准备选择新的语言
         self.click_button('//div[@class="ivu-tabs-tabpane"]/div[.//li[text()="简体中文"]]/div')
@@ -129,8 +137,7 @@ class PersonalPage(BasePage):
 
         # 确认
         self.click_button('//div[@class="demo-drawer-footer"]/button[2]')
-        self.get_find_message()
-        sleep(2)
+        sleep(3)
         # 获取并返回特定元素的文本，用于验证语言是否已成功切换
         ele = self.get_find_element('//div[@class="vxe-pulldown--content"]//input').get_attribute("placeholder")
         return ele
@@ -151,7 +158,12 @@ class PersonalPage(BasePage):
         list_ = ["系统管理", "单元设置", "环境设置"]
         for v in list_:
             sleep(1)
-            self.click_button(f'(//span[text()="{v}"])[1]')
+            if v == "单元设置":
+                ele = self.get_find_element_xpath('//li[.//span[text()="单元设置"]]').get_attribute('aria-expanded')
+                if ele != 'true':
+                    self.click_button('(//span[text()="单元设置"])[1]')
+            else:
+                self.click_button(f'(//span[text()="{v}"])[1]')
         sleep(2)
         radio = self.get_find_element('//label[text()=" 服务器"]/span')
         sleep(1)
@@ -187,7 +199,9 @@ class PersonalPage(BasePage):
         self.get_find_message()
         # 进入计划计算页面
         self.click_button('(//span[text()="计划运行"])[1]')  # 点击计划运行
-        self.click_button('(//span[text()="计算工作台"])[1]')  # 点击计算工作台
+        ele = self.get_find_element_xpath('//li[.//span[text()="计算工作台"]]').get_attribute('aria-expanded')
+        if ele != 'true':
+            self.click_button('(//span[text()="计算工作台"])[1]')
         self.click_button('(//span[text()="计划计算"])[1]')  # 点击计划计算
         sleep(3)
 

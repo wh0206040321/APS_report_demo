@@ -825,6 +825,7 @@ class TestChangeRPage:
         )
         # 点击修改按钮
         changeR.click_edi_button()
+        sleep(1)
 
         # 优先度
         random_int = random.randint(1, 100)
@@ -1007,7 +1008,7 @@ class TestChangeRPage:
             changeR.click_button('//div[@class="filter-btn-bar"]/button')
         sleep(1)
         changeR.click_button('//p[text()="资源"]/ancestor::div[2]/div[3]//input')
-        eles = changeR.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr//td[2]')
+        eles = changeR.finds_elements(By.XPATH, '(//table[@class="vxe-table--body"])[2]//tr//td[2]')
         changeR.right_refresh('资源切换')
         assert len(eles) == 0
         assert not changeR.has_fail_message()
@@ -1219,7 +1220,9 @@ class TestChangeRPage:
         changeR.click_button('//p[text()="资源"]/ancestor::div[2]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
-        eles = changeR.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
+        sleep(1)
+        sleep(1)
+        eles = changeR.finds_elements(By.XPATH, '(//table[@class="vxe-table--body"])[2]//tr//td[2]')
         eles = [ele.text for ele in eles]
         changeR.right_refresh('资源切换')
         assert all(before_data in ele for ele in eles)

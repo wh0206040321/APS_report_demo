@@ -228,6 +228,7 @@ class TestSInterfaceConfigurationPage:
         message = interfaceconfiguration.get_find_message()
         ele = interfaceconfiguration.get_find_element_xpath(
             '//table[@class="vxe-table--body"]//tr[td[4]//span[text()="测试数据22"]]/td[5]').text
+        interfaceconfiguration.right_refresh('接口配置分发')
         assert ele == '访问地址11'
         assert message == "编辑成功！"
         assert not interfaceconfiguration.has_fail_message()
@@ -247,6 +248,7 @@ class TestSInterfaceConfigurationPage:
             interfaceconfiguration.click_button('//div[@class="filter-btn-bar"]/button')
         sleep(1)
         interfaceconfiguration.click_button('//div[p[text()="接口名称"]]/following-sibling::div//input')
+        sleep(1)
         eles = interfaceconfiguration.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr//td[2]')
         interfaceconfiguration.right_refresh('接口配置分发')
         assert len(eles) == 0

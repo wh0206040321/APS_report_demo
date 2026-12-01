@@ -1260,6 +1260,7 @@ class TestMasterPage:
         master.click_button('//p[text()="物料代码"]/ancestor::div[2]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         eles = master.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
         eles = [ele.get_attribute("innerText") for ele in eles]
         master.right_refresh('工艺产能')

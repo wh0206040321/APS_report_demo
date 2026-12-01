@@ -87,7 +87,7 @@ class SynchronizePage(BasePage):
         """切换计划方案。"""
         if js:
             plan = DateDriver()
-            self.click_button(f'//span[@title="{plan.planning}"]')
+            self.click_button(f'//div[@class="unitCodeBox" and contains(text(),"{plan.planning}")]')
 
         self.click_button(f'//ul/li[text()="{name}"]')
         WebDriverWait(self.driver, 10).until(

@@ -277,6 +277,7 @@ class TestSAcceptDataPage:
             acceptdata.click_button('//div[@class="filter-btn-bar"]/button')
         sleep(1)
         acceptdata.click_button('//div[p[text()="接口名称"]]/following-sibling::div//input')
+        sleep(2)
         eles = acceptdata.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr//td[2]')
         acceptdata.right_refresh('接收数据')
         assert len(eles) == 0

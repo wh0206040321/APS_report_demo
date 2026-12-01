@@ -916,6 +916,7 @@ class TestSettingPage:
         setting.click_button(
             f'//tr[./td[3][.//span[text()="{code}"]]]/td[4]//input[@placeholder="请选择"]'
         )
+        sleep(1)
 
         # 打开下拉框
         setting.click_button('//div[text()="下拉框"]')
@@ -1117,9 +1118,9 @@ class TestSettingPage:
             f'//div[@class="el-scrollbar"]//div[@class="quick-query-virtual-item"][1]')
         sleep(1)
         text_values2 = setting.get_find_element_xpath(
-            f'//div[@class="el-scrollbar"]//div[@class="quick-query-virtual-item"][2]').text
+            f'//div[@class="el-scrollbar"]//div[@class="quick-query-virtual-item"][1]').text
         setting.click_button(
-            f'//div[@class="el-scrollbar"]//div[@class="quick-query-virtual-item"][2]')
+            f'//div[@class="el-scrollbar"]//div[@class="quick-query-virtual-item"][1]')
         sleep(1)
         # 展开物料种类下拉框
         # setting.click_button(
@@ -1425,8 +1426,11 @@ class TestSettingPage:
             setting.click_confirm_button()
 
         setting.click_button('//div[div[text()=" 物品 "]]/span')
+        sleep(5)
         setting.click_button('(//span[text()="计划管理"])[1]')
+        sleep(1)
         setting.click_button('(//span[text()="计划基础数据"])[1]')
+        sleep(1)
         try:
             setting.click_button('(//span[text()="物品"])[1]')
         except:
@@ -2238,7 +2242,9 @@ class TestSettingPage:
         sleep(3)
         ele.send_keys(Keys.CONTROL, 'a')
         ele.send_keys(Keys.DELETE)
+        sleep(1)
         ele.send_keys("修改布局")
+        sleep(1)
 
         setting.click_button('(//div[@class="demo-drawer-footer"])[2]/button[2]')
         setting.get_find_message()

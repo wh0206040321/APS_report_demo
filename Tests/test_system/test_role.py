@@ -211,13 +211,13 @@ class TestRolePage:
         role.select_input(name)
         sleep(1)
         role.click_button(f'(//table[@class="vxe-table--body"]//span[text()="{date_driver.username}"])[1]')
-        role.click_button(f'//span[@title="{DateDriver().planning}"]')
+        role.click_button(f'//div[@class="unitCodeBox" and contains(text(),"{DateDriver().planning}")]')
         sleep(1)
         role.click_button(f'//ul/li[text()="{module}"]')
         role.wait_for_loadingbox()
         num_ = len(role.finds_elements(By.XPATH, f'//div[@class="listDivCon"]/div'))
-        swich_name = role.get_find_element_xpath(f'(//div[@class="ivu-dropdown-rel"]//span)[1]').text
-        role.click_button(f'//span[@title="{module}"]')
+        swich_name = role.get_find_element_xpath(f'//div[@class="unitCodeBox"]').text
+        role.click_button(f'//div[@class="unitCodeBox" and contains(text(),"{module}")]')
         role.click_button(f'//ul/li[text()="{date_driver.planning}"]')
         role.wait_for_loadingbox()
         list_ = ["系统管理", "系统设置", "角色管理"]
@@ -261,13 +261,13 @@ class TestRolePage:
         message = role.get_find_message()
 
         driver.refresh()
-        role.click_button(f'//span[@title="{DateDriver().planning}"]')
+        role.click_button(f'//div[@class="unitCodeBox" and contains(text(),"{DateDriver().planning}")]')
 
         role.click_button(f'//ul/li[text()="{module}"]')
         role.wait_for_loadingbox()
         num_ = len(role.finds_elements(By.XPATH, f'//div[@class="listDivCon"]/div'))
-        swich_name = role.get_find_element_xpath(f'(//div[@class="ivu-dropdown-rel"]//span)[1]').text
-        role.click_button(f'//span[@title="{module}"]')
+        swich_name = role.get_find_element_xpath(f'//div[@class="unitCodeBox"]').text
+        role.click_button(f'//div[@class="unitCodeBox" and contains(text(),"{module}")]')
         role.click_button(f'//ul/li[text()="{date_driver.planning}"]')
         role.wait_for_loadingbox()
         list_ = ["系统管理", "系统设置", "角色管理"]
@@ -331,13 +331,13 @@ class TestRolePage:
         message = role.get_find_message()
 
         driver.refresh()
-        role.click_button(f'//span[@title="{DateDriver().planning}"]')
+        role.click_button(f'//div[@class="unitCodeBox" and contains(text(),"{DateDriver().planning}")]')
 
         role.click_button(f'//ul/li[text()="{module}"]')
         role.wait_for_loadingbox()
         num_ = len(role.finds_elements(By.XPATH, f'//div[@class="listDivCon"]/div'))
-        swich_name = role.get_find_element_xpath(f'(//div[@class="ivu-dropdown-rel"]//span)[1]').text
-        role.click_button(f'//span[@title="{module}"]')
+        swich_name = role.get_find_element_xpath(f'//div[@class="unitCodeBox"]').text
+        role.click_button(f'//div[@class="unitCodeBox" and contains(text(),"{module}")]')
         role.click_button(f'//ul/li[text()="{date_driver.planning}"]')
         role.wait_for_loadingbox()
         list_ = ["系统管理", "系统设置", "角色管理"]
@@ -380,13 +380,13 @@ class TestRolePage:
         message = role.get_find_message()
 
         driver.refresh()
-        role.click_button(f'//span[@title="{DateDriver().planning}"]')
+        role.click_button(f'//div[@class="unitCodeBox" and contains(text(),"{DateDriver().planning}")]')
 
         role.click_button(f'//ul/li[text()="{module}"]')
         role.wait_for_loadingbox()
         num_ = len(role.finds_elements(By.XPATH, f'//div[@class="listDivCon"]/div'))
-        swich_name = role.get_find_element_xpath(f'(//div[@class="ivu-dropdown-rel"]//span)[1]').text
-        role.click_button(f'//span[@title="{module}"]')
+        swich_name = role.get_find_element_xpath(f'//div[@class="unitCodeBox"]').text
+        role.click_button(f'//div[@class="unitCodeBox" and contains(text(),"{module}")]')
         role.click_button(f'//ul/li[text()="{date_driver.planning}"]')
         role.wait_for_loadingbox()
         list_ = ["系统管理", "系统设置", "角色管理"]
@@ -417,13 +417,13 @@ class TestRolePage:
         ele = role.finds_elements(By.XPATH, f'//table[@class="vxe-table--body"]//tr/td[3]//span[text()="{after_name}"]')
 
         driver.refresh()
-        role.click_button(f'//span[@title="{DateDriver().planning}"]')
+        role.click_button(f'//div[@class="unitCodeBox" and contains(text(),"{DateDriver().planning}")]')
 
         role.click_button(f'//ul/li[text()="{module}"]')
         role.wait_for_loadingbox()
         num_ = len(role.finds_elements(By.XPATH, f'//div[@class="listDivCon"]/div'))
-        swich_name = role.get_find_element_xpath(f'(//div[@class="ivu-dropdown-rel"]//span)[1]').text
-        role.click_button(f'//span[@title="{module}"]')
+        swich_name = role.get_find_element_xpath(f'//div[@class="unitCodeBox"]').text
+        role.click_button(f'//div[@class="unitCodeBox" and contains(text(),"{module}")]')
         role.click_button(f'//ul/li[text()="{date_driver.planning}"]')
         role.wait_for_loadingbox()
         list_ = ["系统管理", "系统设置", "角色管理"]
@@ -461,16 +461,16 @@ class TestRolePage:
         role.click_all_button("保存")
         message = role.get_find_message()
         driver.refresh()
-        role.click_button(f'//span[@title="{DateDriver().planning}"]')
+        role.click_button(f'//div[@class="unitCodeBox" and contains(text(),"{DateDriver().planning}")]')
 
         role.click_button(f'//ul/li[text()="{module}"]')
         role.wait_for_loadingbox()
         sleep(2)
         num_ = len(role.finds_elements(By.XPATH, f'//div[@class="listDivCon"]/div'))
-        swich_name = role.get_find_element_xpath(f'(//div[@class="ivu-dropdown-rel"]//span)[1]').get_attribute(
+        swich_name = role.get_find_element_xpath(f'//div[@class="unitCodeBox"]').get_attribute(
             'innerText')
         swich_name = swich_name.strip()
-        role.click_button(f'//span[@title="{module}"]')
+        role.click_button(f'//div[@class="unitCodeBox" and contains(text(),"{module}")]')
         role.click_button(f'//ul/li[text()="{date_driver.planning}"]')
         role.wait_for_loadingbox()
         list_ = ["系统管理", "系统设置", "角色管理"]

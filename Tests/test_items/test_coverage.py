@@ -1151,7 +1151,8 @@ class TestCoveragePage:
         coverage.click_button('//div[div[span[text()=" 资源代码"]]]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
-        eles = coverage.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
+        sleep(1)
+        eles = coverage.finds_elements(By.XPATH, '(//table[@class="vxe-table--body"])//tr//td[2]')
         eles = [ele.text for ele in eles]
         coverage.right_refresh('覆盖日历')
         assert all(before_data in ele for ele in eles)

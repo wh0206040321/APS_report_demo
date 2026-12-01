@@ -230,8 +230,16 @@ class TestPlanPage:
         target = WebDriverWait(driver, 10).until(
             EC.element_to_be_clickable((By.XPATH, '//div[@class="vue-treeselect__control-arrow-container"]'))
         )
+        element = driver.find_element(
+            By.CSS_SELECTOR, ".schedulingSchemeSelect"
+        )
+
+        WebDriverWait(driver, 10).until(
+            lambda d: "vue-treeselect--disabled" not in element.get_attribute("class")
+        )
         sleep(3)
         target.click()
+
         ele_input = plan.finds_elements(By.XPATH,
             '//div[@class="vue-treeselect__list"]/div//label'
         )
@@ -263,6 +271,13 @@ class TestPlanPage:
         )
         target = WebDriverWait(driver, 10).until(
             EC.element_to_be_clickable((By.XPATH, '//div[@class="vue-treeselect__control-arrow-container"]'))
+        )
+        element = driver.find_element(
+            By.CSS_SELECTOR, ".schedulingSchemeSelect"
+        )
+
+        WebDriverWait(driver, 10).until(
+            lambda d: "vue-treeselect--disabled" not in element.get_attribute("class")
         )
         sleep(3)
         target.click()

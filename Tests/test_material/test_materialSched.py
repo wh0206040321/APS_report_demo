@@ -564,12 +564,10 @@ class TestMaterialSchedPage:
         sched.enter_texts(
             '//label[text()="名称"]/following-sibling::div//input', f"{name}"
         )
-        sched.click_button('//div[label[text()="创建方式"]]//label[text()="复制方案"]')
-        sched.click_button(
-            '//label[text()="选择复制的方案"]/following-sibling::div/div'
-        )  # 点击下拉框
-        sched.click_button(f'//li[text()="{ele}"]')
+        sched.click_button('//div[label[text()="创建方式"]]//label[text()="预设标准命令"]')
+        sleep(1)
         sched.click_name_ok()  # 点击确定
+        sleep(1)
         sched.click_save_button()  # 点击保存
         sleep(1)
 
@@ -651,6 +649,357 @@ class TestMaterialSchedPage:
         after_value = sched.get_find_element_xpath('//div[div[text()="用户自定义指标项输出 "]]/div[2]').text
         sched.right_refresh('物控方案管理')
         assert all_value1 == all_value2 and after_value in before_value
+        assert not sched.has_fail_message()
+
+    @allure.story("齐套供应设置-预占料供应数据筛选，标准需求表数据筛选，标准供应表数据筛选，标准供应表排序条件式，供需分配有效条件式设置成功")
+    # @pytest.mark.run(order=1)
+    def test_materialsched_attribute2(self, login_to_materialSched):
+        driver = login_to_materialSched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        sched.right_refresh_1('物控方案管理')
+        name = "排产方案(订单级)复制"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        value_list = ['预占料供应数据筛选', '标准需求表数据筛选', '标准供应表数据筛选', '标准供应表排序条件式', '供需分配有效条件式']
+        sched.add_absolute_value(value_list)
+        sleep(1)
+        before_value = sched.get_element_text_list(value_list)
+        sched.get_after_value(name)
+        after_value = sched.get_element_text_list(value_list)
+        sched.right_refresh('物控方案管理')
+        assert after_value == before_value and all(before_value)
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-标准需求表数据排序-降序")
+    # @pytest.mark.run(order=1)
+    def test_materialsched_requirements_sorting1(self, login_to_materialSched):
+        driver = login_to_materialSched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        sleep(2)
+        # 点击对话框
+        sched.click_button(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
+        )
+        sleep(2)
+        sched.click_button(
+            '//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-add"]')
+        sleep(2)
+
+        ele = driver.find_elements(
+            By.XPATH,
+            '//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"]',
+        )
+        ele[0].click()
+        sched.click_button('//div[text()="BOM版本"]')
+        sele_text1 = ele[0].get_attribute("value")
+        ele[1].click()
+        sched.click_button('//div[text()="降序"]')
+        sele_text2 = ele[1].get_attribute("value")
+        sched.click_ok_button()
+        sleep(2)
+        # 获取输入框数据
+        before_input = sched.get_find_element_xpath(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//p'
+        ).text
+        sched.get_after_value(name)
+        after_input = sched.get_find_element_xpath(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//p'
+        ).text
+        sched.right_refresh('物控方案管理')
+        assert (
+                before_input == after_input and 'BOM版本 desc' in before_input
+                and sele_text1 == "BOM版本"
+                and sele_text2 == "降序"
+        )
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-标准需求表数据排序-升序")
+    # @pytest.mark.run(order=1)
+    def test_materialsched_requirements_sorting2(self, login_to_materialSched):
+        driver = login_to_materialSched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        sleep(2)
+        # 点击对话框
+        sched.click_button(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
+        )
+        sleep(2)
+        ele = driver.find_elements(
+            By.XPATH,
+            '//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"]',
+        )
+        ele[0].click()
+        sched.click_button('//div[text()="BOM版本"]')
+        sele_text1 = ele[0].get_attribute("value")
+        ele[1].click()
+        sched.click_button('//div[text()="升序"]')
+        sele_text2 = ele[1].get_attribute("value")
+        sched.click_ok_button()
+        sleep(2)
+        # 获取输入框数据
+        before_input = sched.get_find_element_xpath(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//p'
+        ).text
+        sched.get_after_value(name)
+        after_input = sched.get_find_element_xpath(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//p'
+        ).text
+        sched.right_refresh('物控方案管理')
+        assert (
+                before_input == after_input and 'BOM版本 asc' in before_input
+                and sele_text1 == "BOM版本"
+                and sele_text2 == "升序"
+        )
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-标准需求表数据排序-添加标准需求表数据排序表达式")
+    # @pytest.mark.run(order=1)
+    def test_materialsched_requirements_sorting3(self, login_to_materialSched):
+        driver = login_to_materialSched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        sleep(2)
+        # 点击对话框
+        sched.click_button(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
+        )
+        sched.click_button('//button[@title="添加"]')
+        sched.wait_for_loading_to_disappear()
+        sched.click_button('(//div[text()=" 高级 "])[1]')
+        # 首先，定位到你想要双击的元素
+        element_to_double_click = driver.find_element(
+            By.XPATH, '//span[text()="取得绝对值"]'
+        )
+        # 创建一个 ActionChains 对象
+        actions = ActionChains(driver)
+        # 双击命令
+        actions.double_click(element_to_double_click).perform()
+        sched.click_button(
+            '//div[@class="vxe-modal--box" and .//div[text()="代码设计器"]]//div[@class="vxe-modal--footer"]//span[text()="确定"]')
+        sched.enter_texts('//div[@class="ivu-form-item" and  ./label[text()="名称"]]//input', '策略方案自定义123')
+        sched.click_button('//div[@class="vxe-modal--box" and  .//label[text()="名称"]]//span[text()="确定"]')
+        message = sched.get_find_message()
+        assert message == "保存成功"
+        sched.click_button(
+            '//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-add"]')
+
+        ele = driver.find_elements(
+            By.XPATH,
+            '//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"]',
+        )
+        ele[2].click()
+        sched.click_button('(//div[text()="策略方案自定义123"])[last()]')
+        sele_text1 = ele[2].get_attribute("value")
+        ele[3].click()
+        sched.click_button('(//div[text()="升序"])[last()]')
+        sele_text2 = ele[3].get_attribute("value")
+        sched.click_ok_button()
+        sleep(2)
+        # 获取输入框数据
+        before_input = sched.get_find_element_xpath(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//p'
+        ).text
+        sched.get_after_value(name)
+        after_input = sched.get_find_element_xpath(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//p'
+        ).text
+        sched.right_refresh('物控方案管理')
+        assert (
+                before_input == after_input and '策略方案自定义123 asc' in before_input
+                and sele_text1 == "策略方案自定义123"
+                and sele_text2 == "升序"
+        )
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-标准需求表数据排序-修改标准需求表数据排序表达式")
+    # @pytest.mark.run(order=1)
+    def test_materialsched_requirements_sorting4(self, login_to_materialSched):
+        driver = login_to_materialSched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        # 点击对话框
+        sched.click_button(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
+        )
+        sched.click_button(
+            '(//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"])[3]')
+        sleep(0.5)
+        sched.click_button(
+            '(//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"])[3]')
+        sched.click_button('//button[@title="编辑"]')
+        sched.wait_for_loading_to_disappear()
+        sched.click_button('(//div[text()=" 高级 "])[1]')
+        # 首先，定位到你想要双击的元素
+        element_to_double_click = driver.find_element(
+            By.XPATH, '//span[text()="取得绝对值"]'
+        )
+        # 创建一个 ActionChains 对象
+        actions = ActionChains(driver)
+        # 双击命令
+        actions.double_click(element_to_double_click).perform()
+        sched.click_button(
+            '//div[@class="vxe-modal--box" and .//div[text()="代码设计器"]]//div[@class="vxe-modal--footer"]//span[text()="确定"]')
+        message = sched.get_find_message()
+        assert message == "保存成功"
+        ele = driver.find_elements(
+            By.XPATH,
+            '//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"]',
+        )
+        sele_text1 = ele[2].get_attribute("value")
+        sele_text2 = ele[3].get_attribute("value")
+        sched.click_ok_button()
+        sleep(2)
+        # 获取输入框数据
+        before_input = sched.get_find_element_xpath(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//p'
+        ).text
+        assert (
+                before_input and '策略方案自定义123 asc' in before_input
+                and sele_text1 == "策略方案自定义123"
+                and sele_text2 == "升序"
+        )
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-标准需求表数据排序-往上移动表达式")
+    # @pytest.mark.run(order=1)
+    def test_materialsched_requirements_sorting5(self, login_to_materialSched):
+        driver = login_to_materialSched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 点击对话框
+        sched.click_button(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
+        )
+        sched.click_button(
+            '(//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"])[3]')
+        sleep(0.5)
+        sched.click_button(
+            '(//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"])[3]')
+        sched.click_button(
+            '//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-arrow-up"]')
+
+        ele = driver.find_elements(
+            By.XPATH,
+            '//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"]',
+        )
+        sele_text1 = ele[0].get_attribute("value")
+        sele_text2 = ele[1].get_attribute("value")
+        sched.click_ok_button()
+        sleep(2)
+        # 获取输入框数据
+        before_input = sched.get_find_element_xpath(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//p'
+        ).text
+        sched.get_after_value(name)
+        after_input = sched.get_find_element_xpath(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//p'
+        ).text
+        sched.right_refresh('物控方案管理')
+        assert (
+                before_input == after_input and '策略方案自定义123 asc,BOM版本 asc' in before_input
+                and sele_text1 == "策略方案自定义123"
+                and sele_text2 == "升序"
+        )
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-标准需求表数据排序-往下移动表达式")
+    # @pytest.mark.run(order=1)
+    def test_materialsched_requirements_sorting6(self, login_to_materialSched):
+        driver = login_to_materialSched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        # 点击对话框
+        sched.click_button(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
+        )
+        sched.click_button(
+            '(//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"])[1]')
+        sleep(0.5)
+        sched.click_button(
+            '(//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"])[1]')
+        sched.click_button(
+            '//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-arrow-down"]')
+
+        ele = driver.find_elements(
+            By.XPATH,
+            '//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"]',
+        )
+        sele_text1 = ele[2].get_attribute("value")
+        sele_text2 = ele[3].get_attribute("value")
+        sched.click_ok_button()
+        sleep(2)
+        # 获取输入框数据
+        before_input = sched.get_find_element_xpath(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//p'
+        ).text
+        assert (
+                before_input and 'BOM版本 asc,策略方案自定义123 asc' in before_input
+                and sele_text1 == "策略方案自定义123"
+                and sele_text2 == "升序"
+        )
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-标准需求表数据排序-删除表达式成功")
+    # @pytest.mark.run(order=1)
+    def test_materialsched_requirements_sorting7(self, login_to_materialSched):
+        driver = login_to_materialSched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 点击对话框
+        sched.click_button(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
+        )
+        sched.click_button(
+            '(//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"])[1]')
+        sleep(0.5)
+        sched.click_button(
+            '(//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"])[1]')
+        sched.click_button(
+            '//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-close"]')
+        sched.click_button('//div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]')
+        sleep(1)
+        sched.click_button(
+            '(//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"])[1]')
+        sleep(0.5)
+        sched.click_button(
+            '(//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"])[1]')
+        sched.click_button(
+            '//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-close"]')
+        sched.click_button('//div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]')
+        sleep(1)
+        sched.click_ok_button()
+        sleep(2)
+        # 获取输入框数据
+        before_input = sched.get_find_element_xpath(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//p'
+        ).text
+        sched.get_after_value(name)
+        after_input = sched.get_find_element_xpath(
+            '//div[text()="标准需求表数据排序 "]/following-sibling::div//p'
+        ).text
+        sched.right_refresh('物控方案管理')
+        assert (
+                '策略方案自定义123 asc' not in before_input and 'BOM版本 asc' not in before_input
+                and before_input == after_input
+        )
         assert not sched.has_fail_message()
 
     @allure.story("方案设置点击存储过程执行点击不报错")

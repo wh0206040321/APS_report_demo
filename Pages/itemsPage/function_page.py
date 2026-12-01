@@ -37,7 +37,9 @@ class FunctionPage(BasePage):
     def go_navigation(self, name1="", name2="", name3=""):
         """前往导航栏"""
         self.click_button('(//span[text()="计划管理"])[1]')  # 点击计划管理
-        self.click_button('(//span[text()="计划基础数据"])[1]')  # 点击计划基础数据
+        ele = self.get_find_element_xpath('//li[.//span[text()="计划基础数据"]]').get_attribute('aria-expanded')
+        if ele != 'true':
+            self.click_button('(//span[text()="计划基础数据"])[1]')
         if name1 != '':
             self.click_button(f'(//span[text()="{name1}"])[1]')
             sleep(1)

@@ -66,7 +66,11 @@ class TestTableSettingPage:
     def test_tablesetting_addlayout(self, login_to_tablesetting):
         driver = login_to_tablesetting  # WebDriver 实例
         item = ItemPage(driver)  # 用 driver 初始化 ItemPage
+        setting = SettingPage(driver)  # 用 driver 初始化 SettingPage
         layout = "测试布局A"
+        ele = item.finds_elements(By.XPATH, f'//div[@class="tabsDivItemCon"]/div[text()=" {layout} "]')
+        if ele:
+            setting.del_layout('测试布局A')
         item.add_layout(layout)
         # 获取布局名称的文本元素
         name = item.get_find_element_xpath(
@@ -85,6 +89,7 @@ class TestTableSettingPage:
         setting.click_right_click_row('(//table[@class="vxe-table--body"]//tr[1]//td[1])[2]', '复制')
         setting.click_button('//p[text()="物料代码"]/ancestor::div[2]//input')
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         sleep(1)
         ele = setting.get_find_element_xpath('//p[text()="物料代码"]/ancestor::div[2]//input').get_attribute('value')
         setting.right_refresh('物品')
@@ -139,6 +144,9 @@ class TestTableSettingPage:
     def test_tablesetting_unhiderow2(self, login_to_tablesetting):
         driver = login_to_tablesetting  # WebDriver 实例
         setting = SettingPage(driver)  # 用 driver 初始化 SettingPage
+        ele = setting.finds_elements(By.XPATH, '//span[@class="hiddenRowIcon hiddenRowIcon_Top"]/i')
+        if ele:
+            ele[0].click()
         setting.click_right_click_row('(//table[@class="vxe-table--body"]//tr[1]//td[1])[2]', '隐藏行')
 
         after_ = setting.get_find_element_xpath('//table[@class="vxe-table--body"]//tr[1]//td[2]').text
@@ -350,6 +358,7 @@ class TestTableSettingPage:
         setting.click_button('//p[text()="订单代码"]/ancestor::div[2]//input')
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
         sleep(1)
+        sleep(1)
         ele = setting.get_find_element_xpath('//p[text()="订单代码"]/ancestor::div[2]//input').get_attribute('value')
         setting.right_refresh('制造订单')
         assert ele == '1'
@@ -555,6 +564,7 @@ class TestTableSettingPage:
         setting.click_right_click_row('(//table[@class="vxe-table--header"]//tr/th[2])[1]//p', '复制')
         setting.click_button('//p[text()="物料代码"]/ancestor::div[2]//input')
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         sleep(1)
         ele = setting.get_find_element_xpath('//p[text()="物料代码"]/ancestor::div[2]//input').get_attribute('value')
         setting.right_refresh('物品')

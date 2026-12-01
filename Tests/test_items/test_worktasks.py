@@ -216,6 +216,7 @@ class TestWorkTasksPage:
         workdetails.click_button('//p[text()="订单"]/ancestor::div[2]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         eles = workdetails.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[3]')
         eles = [ele.text for ele in eles]
         workdetails.right_refresh('工作明细')
@@ -392,6 +393,7 @@ class TestWorkTasksPage:
         workdetails.click_button('//p[text()="订单编号"]/ancestor::div[2]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         eles = workdetails.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[5]')
         eles = [ele.text for ele in eles]
         workdetails.right_refresh('任务明细')
@@ -547,6 +549,7 @@ class TestWorkTasksPage:
         workdetails.click_button('//p[text()="订单编号"]/ancestor::div[2]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         eles = workdetails.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[4]')
         eles = [ele.text for ele in eles]
         workdetails.right_refresh('工作需求明细')
@@ -699,6 +702,7 @@ class TestWorkTasksPage:
         workdetails.click_button('//p[text()="数量"]/ancestor::div[2]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         eles = workdetails.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[4]')
         eles = [ele.text for ele in eles]
         workdetails.right_refresh('工作关联明细')

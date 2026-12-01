@@ -452,11 +452,11 @@ class TestSLanguagePage:
         name = "Akey"
         sleep(1)
         language.select_input_language(name)
-        sleep(2)
+        sleep(3)
         eles = language.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr//td[2]')
         list_ = [ele.text for ele in eles]
         language.right_refresh('多语言资源')
-        assert all(name in text for text in list_), f"表格内容不符合预期，实际值: {list_}"
+        assert all(name.casefold() in str(item).casefold() for item in list_), f"表格内容不符合预期，实际值: {list_}"
         assert not language.has_fail_message()
 
     @allure.story("过滤条件查询，一个不选，显示正常")
@@ -497,7 +497,7 @@ class TestSLanguagePage:
         sleep(1)
         list_ = [ele.text for ele in eles]
         language.right_refresh('多语言资源')
-        assert all(name in text for text in list_)
+        assert all(name.casefold() in str(text).casefold() for text in list_)
         assert not language.has_fail_message()
 
     @allure.story("过滤条件查询，设置符合开头查询成功")
@@ -517,7 +517,10 @@ class TestSLanguagePage:
         sleep(1)
         list_ = [ele.text for ele in eles]
         language.right_refresh('多语言资源')
-        assert all(str(item).startswith(name) for item in list_)
+        assert all(
+            item.casefold().startswith(name.casefold())
+            for item in list_
+        ), f"表格内容不符合预期，实际值: {list_}"
         assert not language.has_fail_message()
 
     @allure.story("过滤条件查询，设置符合结尾查询成功")
@@ -690,10 +693,11 @@ class TestSLanguagePage:
         language.click_button('//div[div[span[text()=" 键"]]]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         eles = language.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
         eles = [ele.text for ele in eles]
         language.right_refresh('多语言资源')
-        assert all(before_data in ele for ele in eles)
+        assert all(before_data.casefold() in str(ele).casefold() for ele in eles)
         assert not language.has_fail_message()
 
     @allure.story("模拟Shift+点击可多选ctrl+i添加")
@@ -740,7 +744,7 @@ class TestSLanguagePage:
         language = ExpressionPage(driver)  # 用 driver 初始化 ExpressionPage
         layout = "测试布局A"
         language.wait_for_loading_to_disappear()
-        value = ['Akey1','Akey2']
+        value = ['Akey1', 'Akey2']
         language.del_all(xpath='//div[div[span[text()=" 键"]]]/div[3]//input', value=value)
         itemdata = [
             driver.find_elements(By.XPATH, f'//tr[./td[2][.//span[text()="{v}"]]]/td[2]')

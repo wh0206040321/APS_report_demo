@@ -50,6 +50,10 @@ class SchedPage(BasePage):
         """点击时间属性"""
         self.click_button('//div[text()=" 时间属性 "]')
 
+    def click_general_sched(self):
+        """点击时间属性"""
+        self.click_button('//div[text()=" 通用属性 "]')
+
     def click_name_ok(self):
         """点击确定按钮."""
         sleep(1)
@@ -197,6 +201,27 @@ class SchedPage(BasePage):
             # 点击保存
             self.click_save_button()
 
+    def select_menu_options(self, menu_names: list, index: int = 2):
+        """批量选择菜单选项"""
+        for name in menu_names:
+            xpaths = [
+                f'//div[span[text()="{name}"]]/following-sibling::div',
+                f'//div[span[text()="{name}"]]/following-sibling::div//ul[2]/li[{index}]'
+            ]
+
+            for xpath in xpaths:
+                self.click_button(xpath)
+                sleep(0.5)
+
+    def get_input_values(self, menu_names: list) -> list:
+        """根据菜单名称批量获取对应输入框的 value"""
+        return [
+            self.get_find_element_xpath(
+                f'//div[span[text()="{name}"]]/following-sibling::div//input/following-sibling::div/input'
+            ).get_attribute("value")
+            for name in menu_names
+        ]
+
     def batch_sched_dialog_box(self, xpath_list=[], new_value=""):
         """选择对话框选择表格"""
         for index, xpath in enumerate(xpath_list, start=1):
@@ -219,7 +244,7 @@ class SchedPage(BasePage):
         self.click_button(
             f'//div[span[text()="{name}"]]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
         )
-        self.click_button('//div[@class="vxe-modal--body"]//i[@class="ivu-icon ivu-icon-md-add"]')
+        self.click_button('//div[text()="表达式列表"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-add"]')
         self.click_button('(//i[@class="ivu-icon ivu-icon-md-albums"])[last()]')
         sleep(2)
         ele = self.get_find_element_xpath(
@@ -229,6 +254,14 @@ class SchedPage(BasePage):
         ActionChains(self.driver).double_click(ele).perform()
         sleep(1)
         self.click_button('(//div[@class="vxe-modal--footer"]//span[text()="确定"])[3]')
+        self.click_button('(//div[@class="vxe-modal--footer"]//span[text()="确定"])[2]')
+        sleep(1)
+
+    def del_property_editing(self, name):
+        self.click_button(
+            f'//div[span[text()="{name}"]]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
+        )
+        self.click_button('//div[text()="表达式列表"]/ancestor::div[@class="vxe-modal--box"]//i[contains(@class,"ivu-icon-md-close")]')
         self.click_button('(//div[@class="vxe-modal--footer"]//span[text()="确定"])[2]')
         sleep(1)
 
@@ -243,3 +276,38 @@ class SchedPage(BasePage):
                  "(//div[contains(@class, 'vxe-loading') and contains(@class, 'vxe-table--loading') and contains(@class, 'is--visible')])[1]")
             )
         )
+
+    def add_absolute_value(self, values):
+        for value in values:
+            # 根据传入的值动态点击
+            self.click_button(
+                f'//div[text()="{value} "]/following-sibling::div'
+                '//i[@class="ivu-icon ivu-icon-md-albums"]'
+            )
+            # 点击高级
+            self.click_button('//div[text()=" 高级 "]')
+            # 双击取得绝对值
+            element = self.get_find_element_xpath(
+                '//span[text()="取得绝对值"]'
+            )
+            actions = ActionChains(self.driver)
+            actions.double_click(element).perform()
+            # 点击确定
+            self.click_ok_button()
+
+    def get_element_text_list(self, values):
+        """
+        根据传入的名称列表，获取对应元素的文本
+
+        :param values: 例如 ['a', 'b']
+        :return: 文本列表
+        """
+        result = []
+
+        for value in values:
+            text = self.get_find_element_xpath(
+                f'//div[text()="{value} "]/following-sibling::div//p'
+            ).text
+            result.append(text)
+
+        return result

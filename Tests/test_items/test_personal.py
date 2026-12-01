@@ -413,7 +413,15 @@ class TestPersonalPage:
         target = WebDriverWait(driver, 10).until(
             EC.element_to_be_clickable((By.XPATH, '//div[@class="vue-treeselect__control-arrow-container"]'))
         )
+        element = driver.find_element(
+            By.CSS_SELECTOR, ".schedulingSchemeSelect"
+        )
+
+        WebDriverWait(driver, 10).until(
+            lambda d: "vue-treeselect--disabled" not in element.get_attribute("class")
+        )
         sleep(3)
+
         target.click()
 
         # 等待第一个方案标签可点击后点击选择

@@ -610,6 +610,7 @@ class TestSAppsPage:
         apps.click_button('//div[div[p[text()="应用代码"]]]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         eles = apps.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
         eles = [ele.text for ele in eles]
         apps.right_refresh('应用管理')

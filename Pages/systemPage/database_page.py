@@ -158,7 +158,7 @@ class DateBasePage(BasePage):
             self.click_button(xpath_list[3])
             self.enter_texts(xpath_list[4], '100')
             self.click_confirm()
-            sleep(1)
+            sleep(3)
             self.click_all_button("保存")
         if fieldbutton_name == '编辑':
             self.click_button('//label[text()="备注"]')
@@ -173,5 +173,5 @@ class DateBasePage(BasePage):
             self.click_button(f'(//table[@class="vxe-table--body"])[3]//tr/td[2]//span[text()="{field_code}"]')
             self.click_field_button(fieldbutton_name)
             self.click_button('//div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]')
-            sleep(1)
+            sleep(3)
             self.click_all_button("保存")

@@ -1251,7 +1251,8 @@ class TestChangeSpecPage:
         changespec.click_button('//p[text()="资源"]/ancestor::div[2]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
-        eles = changespec.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
+        sleep(1)
+        eles = changespec.finds_elements(By.XPATH, '(//table[@class="vxe-table--body"])[2]//tr//td[2]')
         eles = [ele.text for ele in eles]
         changespec.right_refresh('生产特征1切换')
         assert all(before_data in ele for ele in eles)

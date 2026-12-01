@@ -20,6 +20,7 @@ from pathlib import Path
 from Utils.self_healing_driver import SelfHealingDriver
 
 from Utils.video_recorder import video_recorder
+from Utils.dialog_helper import dismiss_error_dialogs
 
 # 存储重试状态的字典
 retry_video_started = {}
@@ -103,6 +104,16 @@ def pytest_runtest_setup(item):
     outcome = yield
 
     test_name = sanitize_filename(item.nodeid.split("::")[-1])
+
+    # 用例开始前：清理上一个用例遗留的错误弹窗（Network Error 等）及其遮罩，
+    # 避免共享浏览器时弹窗拦截后续用例的点击，造成连锁失败
+    for driver in list(all_driver_instances.values()):
+        try:
+            dismissed = dismiss_error_dialogs(driver)
+            if dismissed:
+                logger.warning(f"🧹 [{test_name}] 用例开始前清理了 {dismissed} 个错误弹窗")
+        except Exception as e:
+            logger.debug(f"[DEBUG] 清理弹窗异常（可忽略）: {e}")
 
     # 启动录屏前检查是否已经在录制
     if not video_recorder.recording:
@@ -193,6 +204,18 @@ def pytest_runtest_makereport(item, call):
     # ============================
     if report.failed and report.when in ("setup", "call", "teardown"):
         try_capture(test_name)
+
+    # ============================
+    # 用例结束后清场：截图取证完成后再关弹窗，
+    # 保证失败证据保留，同时为重试/下一个用例留下干净环境
+    # ============================
+    for driver in list(all_driver_instances.values()):
+        try:
+            dismissed = dismiss_error_dialogs(driver)
+            if dismissed:
+                logger.warning(f"🧹 [{test_name}] 用例结束后清理了 {dismissed} 个错误弹窗")
+        except Exception as e:
+            logger.debug(f"[DEBUG] 清理弹窗异常（可忽略）: {e}")
 
 
 # ==================== Fixture 钩子 ====================

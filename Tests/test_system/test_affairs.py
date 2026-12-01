@@ -441,6 +441,7 @@ class TestAffairsPage:
         affairs.input_text(name)
         sleep(3)
         elements = affairs.finds_elements(By.XPATH, '//div[@class="template-card__title"]/div')
+        affairs.right_refresh()
         assert count == len(elements)
         assert not affairs.has_fail_message()
 

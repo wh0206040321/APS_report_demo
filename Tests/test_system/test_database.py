@@ -127,9 +127,29 @@ class TestSDateBasePage:
     def test_database_addcoderepeat(self, login_to_database):
         driver = login_to_database  # WebDriver 实例
         data = DateBasePage(driver)  # 用 driver 初始化 DateBasePage
+        add = AddsPages(driver)
         code = 'AAtest1'
         name = 'AAtest2'
-        data.add_table_code(button_name='编辑', code=code, field_code=name, fieldbutton_name='添加')
+        xpath_list = [
+            '//div[label[text()="字段代码"]]//input',
+            '//div[label[text()="字段名称"]]//input',
+            '//div[label[text()="类型"]]//i',
+            '//li[text()="字符"]',
+            '//div[label[text()="长度"]]//input',
+        ]
+
+        data.select_input_database("表代码", code)
+        sleep(2)
+        data.click_button(f'(//table[@class="vxe-table--body"])[1]//tr[1]/td[2]//span[text()="{code}"]')
+        data.click_all_button("编辑")
+        sleep(2)
+
+        data.click_field_button('添加')
+        add.batch_modify_input(xpath_list[:2], name)
+        data.click_button(xpath_list[2])
+        data.click_button(xpath_list[3])
+        data.enter_texts(xpath_list[4], '100')
+        data.click_confirm()
         message = data.get_error_message()
         data.click_button('//div[@class="vxe-modal--footer"]//span[text()="取消"]')
         data.click_all_button("取消")

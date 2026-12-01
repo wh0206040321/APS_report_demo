@@ -1,3 +1,4 @@
+import logging
 import random
 import re
 from time import sleep
@@ -6,6 +7,7 @@ from datetime import datetime
 import allure
 import pytest
 from selenium import webdriver
+from selenium.common import WebDriverException
 from selenium.webdriver import Keys
 from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.common.action_chains import ActionChains
@@ -16,28 +18,50 @@ from selenium.webdriver.support.ui import WebDriverWait
 from Pages.materialPage.warehouseLocation_page import WarehouseLocationPage
 from Pages.itemsPage.login_page import LoginPage
 from Utils.data_driven import DateDriver
-from Utils.driver_manager import create_driver, safe_quit, all_driver_instances
+from Utils.driver_manager import create_driver, safe_quit, all_driver_instances, capture_screenshot
 
 
 @pytest.fixture(scope="module")
 def login_to_item():
-    """初始化并返回 driver"""
-    driver_path = DateDriver().driver_path
-    driver = create_driver(driver_path)
-    driver.implicitly_wait(3)
+    driver = None
+    try:
+        """初始化并返回 driver"""
+        date_driver = DateDriver()
+        # 初始化 driver
+        driver = create_driver(date_driver.driver_path)
+        driver.implicitly_wait(3)
 
-    # 初始化登录页面
-    page = LoginPage(driver)  # 初始化登录页面
-    page.navigate_to(DateDriver().url)  # 导航到登录页面
-    page.login(DateDriver().username, DateDriver().password, DateDriver().planning)
-    page.click_button('(//span[text()="物控管理"])[1]')
-    page.click_button('(//span[text()="物控基础数据"])[1]')
-    page.click_button('(//span[text()="物控工作日历"])[1]')  # 点击物控工作日历
-    yield driver  # 提供给测试用例使用
-    safe_quit(driver)
+        # 初始化登录页面
+        page = LoginPage(driver)  # 初始化登录页面
+        url = date_driver.url
+        print(f"[INFO] 正在导航到 URL: {url}")
+        # 尝试访问 URL，捕获连接错误
+        for attempt in range(2):
+            try:
+                page.navigate_to(url)
+                break
+            except WebDriverException as e:
+                capture_screenshot(driver, f"login_fail_{attempt + 1}")
+                logging.warning(f"第 {attempt + 1} 次连接失败: {e}")
+                driver.refresh()
+                sleep(date_driver.URL_RETRY_WAIT)
+        else:
+            logging.error("连接失败多次，测试中止")
+            safe_quit(driver)
+            raise RuntimeError("无法连接到登录页面")
+
+        page.login(date_driver.username, date_driver.password, date_driver.planning)
+        page.click_button('(//span[text()="物控管理"])[1]')  # 点击计划管理
+        page.click_button('(//span[text()="物控基础数据"])[1]')  # 点击计划基础数据
+        page.click_button('(//span[text()="物料工作日历"])[1]')  # 点击物品
+        page.wait_for_loading_to_disappear()
+        yield driver  # 提供给测试用例使用
+    finally:
+        if driver:
+            safe_quit(driver)
 
 
-@allure.feature("物控工作日历测试用例")
+@allure.feature("物料工作日历测试用例")
 @pytest.mark.run(order=108)
 class TestItemPage:
     @pytest.fixture(autouse=True)
@@ -338,7 +362,7 @@ class TestItemPage:
         sleep(1)
         self.item.click_button('//div[div[span[text()=" 日历类别"]]]//input')
         eles = self.item.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr//td[2]')
-        self.item.right_refresh('物控工作日历')
+        self.item.right_refresh('物料工作日历')
         assert len(eles) == 0
         assert not self.item.has_fail_message()
 
@@ -357,7 +381,7 @@ class TestItemPage:
         eles = self.item.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr//td[2]')
         sleep(1)
         list_ = [ele.get_attribute('innerText') for ele in eles]
-        self.item.right_refresh('物控工作日历')
+        self.item.right_refresh('物料工作日历')
         assert all(first_char.lower() in text.lower() for text in list_)
         assert not self.item.has_fail_message()
 
@@ -376,7 +400,7 @@ class TestItemPage:
         eles = self.item.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr//td[2]')
         sleep(1)
         list_ = [ele.get_attribute('innerText') for ele in eles]
-        self.item.right_refresh('物控工作日历')
+        self.item.right_refresh('物料工作日历')
         assert all(str(item).lower().startswith(first_char.lower()) for item in list_)
         assert not self.item.has_fail_message()
 
@@ -395,7 +419,7 @@ class TestItemPage:
         eles = self.item.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr//td[2]')
         sleep(1)
         list_ = [ele.get_attribute('innerText') for ele in eles]
-        self.item.right_refresh('物控工作日历')
+        self.item.right_refresh('物料工作日历')
         assert all(str(item).lower().endswith(last_char.lower()) for item in list_)
         assert not self.item.has_fail_message()
 
@@ -415,7 +439,7 @@ class TestItemPage:
         ele = self.item.get_find_element_xpath(
             '//div[div[span[text()=" 日历类别"]]]//i[contains(@class,"suffixIcon")]').get_attribute(
             "class")
-        self.item.right_refresh('物控工作日历')
+        self.item.right_refresh('物料工作日历')
         assert ele == "vxe-icon-funnel suffixIcon"
         assert not self.item.has_fail_message()
 
@@ -473,7 +497,7 @@ class TestItemPage:
     # @allure.story("模拟多选删除")
     # # @pytest.mark.run(order=1)
     # def test_WorkCalendar_shiftdel(self, login_to_item):
-    #     self.item.right_refresh('物控工作日历')
+    #     self.item.right_refresh('物料工作日历')
     #     elements = ['(//table[@class="vxe-table--body"]//tr[1]//td[1])[1]',
     #                 '(//table[@class="vxe-table--body"]//tr[2]//td[1])[1]']
     #     self.item.click_button(elements[0])
@@ -526,7 +550,7 @@ class TestItemPage:
     # @allure.story("模拟ctrl+c复制可查询")
     # # @pytest.mark.run(order=1)
     # def test_WorkCalendar_ctrlC(self, login_to_item):
-    #     self.item.right_refresh('物控工作日历')
+    #     self.item.right_refresh('物料工作日历')
     #     self.item.click_button('//table[@class="vxe-table--body"]//tr[2]//td[2]')
     #     before_data = self.item.get_find_element_xpath('//table[@class="vxe-table--body"]//tr[2]//td[2]').text
     #     sleep(1)
@@ -536,7 +560,7 @@ class TestItemPage:
     #     ActionChains(self.driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
     #     eles = self.item.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
     #     eles = [ele.get_attribute('innerText') for ele in eles]
-    #     self.item.right_refresh('物控工作日历')
+    #     self.item.right_refresh('物料工作日历')
     #     assert all(before_data in ele for ele in eles)
     #     assert not self.item.has_fail_message()
     #
@@ -579,7 +603,7 @@ class TestItemPage:
         value = ['1测试日历A', '1测试日历B']
         self.item.del_all(value, xpath='//div[div[span[text()=" 日历类别"]]]//input')
 
-        self.item.right_refresh('物控工作日历')
+        self.item.right_refresh('物料工作日历')
         itemdata = [
             self.driver.find_elements(By.XPATH, f'//tr[./td[2][.//span[text()="{v}"]]]/td[2]')
             for v in value[:2]

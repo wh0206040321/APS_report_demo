@@ -637,6 +637,7 @@ class TestMaterialCalendarPage:
         calendar.click_button('//div[div[span[text()=" 收货日历编码"]]]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         eles = calendar.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
         eles = [ele.text for ele in eles]
         calendar.right_refresh('收货日历')

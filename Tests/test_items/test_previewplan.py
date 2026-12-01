@@ -175,7 +175,7 @@ class TestPreviewPlanPage:
         operationPlan.click_inputbutton()
         # 选择当前日期（点击带有 today 和 focused 样式的日期单元格）
         operationPlan.click_button(
-            '//span[contains(@class,"ivu-date-picker-cells-cell-today")]/preceding-sibling::span[1]'
+            '//span[contains(@class,"ivu-date-picker-cells-cell-today")]/preceding-sibling::span[2]'
         )
         # 点击下月按钮
         operationPlan.click_button(

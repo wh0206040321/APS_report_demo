@@ -7,6 +7,7 @@ from time import sleep
 import allure
 import pytest
 from selenium import webdriver
+from selenium.common import WebDriverException
 from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.common.action_chains import ActionChains
 from selenium.webdriver.common.by import By
@@ -17,25 +18,47 @@ from selenium.webdriver.support.ui import WebDriverWait
 from Pages.materialPage.warehouseLocation_page import WarehouseLocationPage
 from Pages.itemsPage.login_page import LoginPage
 from Utils.data_driven import DateDriver
-from Utils.driver_manager import create_driver, safe_quit, all_driver_instances
+from Utils.driver_manager import create_driver, safe_quit, all_driver_instances, capture_screenshot
 
 
 @pytest.fixture(scope="module")
 def login_to_item():
-    """初始化并返回 driver"""
-    driver_path = DateDriver().driver_path
-    driver = create_driver(driver_path)
-    driver.implicitly_wait(3)
+    driver = None
+    try:
+        """初始化并返回 driver"""
+        date_driver = DateDriver()
+        # 初始化 driver
+        driver = create_driver(date_driver.driver_path)
+        driver.implicitly_wait(3)
 
-    # 初始化登录页面
-    page = LoginPage(driver)  # 初始化登录页面
-    page.navigate_to(DateDriver().url)  # 导航到登录页面
-    page.login(DateDriver().username, DateDriver().password, DateDriver().planning)
-    page.click_button('(//span[text()="物控管理"])[1]')  # 点击计划管理
-    page.click_button('(//span[text()="物控基础数据"])[1]')  # 点击计划基础数据
-    page.click_button('(//span[text()="物料BOM"])[1]')  # 点击物料BOM
-    yield driver  # 提供给测试用例使用
-    safe_quit(driver)
+        # 初始化登录页面
+        page = LoginPage(driver)  # 初始化登录页面
+        url = date_driver.url
+        print(f"[INFO] 正在导航到 URL: {url}")
+        # 尝试访问 URL，捕获连接错误
+        for attempt in range(2):
+            try:
+                page.navigate_to(url)
+                break
+            except WebDriverException as e:
+                capture_screenshot(driver, f"login_fail_{attempt + 1}")
+                logging.warning(f"第 {attempt + 1} 次连接失败: {e}")
+                driver.refresh()
+                sleep(date_driver.URL_RETRY_WAIT)
+        else:
+            logging.error("连接失败多次，测试中止")
+            safe_quit(driver)
+            raise RuntimeError("无法连接到登录页面")
+
+        page.login(date_driver.username, date_driver.password, date_driver.planning)
+        page.click_button('(//span[text()="物控管理"])[1]')  # 点击计划管理
+        page.click_button('(//span[text()="物控基础数据"])[1]')  # 点击计划基础数据
+        page.click_button('(//span[text()="物料BOM"])[1]')  # 点击物品
+        page.wait_for_loading_to_disappear()
+        yield driver  # 提供给测试用例使用
+    finally:
+        if driver:
+            safe_quit(driver)
 
 
 @allure.feature("物料BOM测试用例")
@@ -121,12 +144,13 @@ class TestItemPage:
         # 声明必填项的xpath和判断的边框颜色
         color_value = "rgb(255, 0, 0)"
         # 获取必填项公共方法判断颜色的结果
-        val = self.item.add_none([
-            "//div[@id='p34nag46-7evf']//input",
-            "//div[@id='o7c9sdve-vat3']//input",
-            "//div[@id='ywz9q11i-sp3b']//input",
-            "//div[@id='u2tgl5h9-otp1']//div[2]"
-        ], color_value)
+        list_ = [
+            '//div[span[text()=" 产品编码 "]]/following-sibling::div//input',
+            '//div[span[text()=" 物料编号 "]]/following-sibling::div//input',
+            '//div[span[text()=" BOM版本 "]]/following-sibling::div//input',
+            '//div[span[text()=" BOM用量 "]]/following-sibling::div//input/ancestor::div[2]',
+        ]
+        val = self.item.add_none(list_, color_value)
         self.item.click_button('//div[@class="vxe-modal--footer"]//span[text()="取消"]')
         assert val
         assert not self.item.has_fail_message()
@@ -137,19 +161,19 @@ class TestItemPage:
         # 点击新增按钮
         self.item.click_add_button()
         # 输入第一个必填项
-        self.item.enter_texts("//div[@id='p34nag46-7evf']//input", "text1231")
+        self.item.enter_texts(self.req_input_xpath_list[0], "text1231")
         # 点击确定
         self.item.click_button('//div[@class="vxe-modal--footer"]//span[text()="确定"]')
         sleep(1)
         # 声明必填项的xpath和判断的边框颜色
-        xpath_list = [
-            "//div[@id='ywz9q11i-sp3b']//input",
-            "//div[@id='o7c9sdve-vat3']//input",
-            "//div[@id='u2tgl5h9-otp1']//div[2]"
-        ]
         color_value = "rgb(255, 0, 0)"
         # 获取必填项公共方法判断颜色的结果
-        val = self.item.add_none(xpath_list, color_value)
+        list_ = [
+            '//div[span[text()=" 物料编号 "]]/following-sibling::div//input',
+            '//div[span[text()=" BOM版本 "]]/following-sibling::div//input',
+            '//div[span[text()=" BOM用量 "]]/following-sibling::div//input/ancestor::div[2]',
+        ]
+        val = self.item.add_none(list_, color_value)
         self.item.click_button('//div[@class="vxe-modal--footer"]//span[text()="取消"]')
         assert val
         assert not self.item.has_fail_message()

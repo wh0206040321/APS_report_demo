@@ -119,7 +119,7 @@ class TestAuditLogPage:
     def test_auditlog_defaultsele3(self, login_to_auditlog):
         driver = login_to_auditlog  # WebDriver 实例
         audit = AuditLogPage(driver)  # 用 driver 初始化 AuditLogPage
-        name = '洪奥青'
+        name = audit.get_find_element_xpath('//table[@class="vxe-table--body"]//tr[1]/td[3]').text
         today = datetime.now().date()
         # 格式化为年/月/日
         formatted_date = today.strftime("%Y/%m/%d")

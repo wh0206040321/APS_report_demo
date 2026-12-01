@@ -151,7 +151,7 @@ class TestSchedPage:
             sched.click_button(f'//span[text()="{name}"]/ancestor::span/preceding-sibling::span')
 
         addtext = sched.get_find_element_xpath(
-            f'(//div[@class="ivu-radio-group ivu-radio-group-small ivu-radio-small ivu-radio-group-button"])[1]/label[text()="{name}"]'
+            f'//div[contains(@class,"ivu-radio-group-button")]/label[text()="{name}"]'
         ).get_attribute('innerText')
         addtext1 = sched.get_find_element_xpath(
             '//ul[@class="ivu-tree-children" and @visible="visible"]/li/ul[last()]/li/span[2]'
@@ -171,7 +171,7 @@ class TestSchedPage:
         # 选中为22的方案
         name = '22'
         sched.click_button(
-            f'(//div[@class="ivu-radio-group ivu-radio-group-small ivu-radio-small ivu-radio-group-button"])[1]/label[text()="{name}"]'
+            f'//div[contains(@class,"ivu-radio-group-button")]/label[text()="{name}"]'
         )
         sched.click_del_schedbutton()  # 点击删除
         sched.click_button('//div[@class="ivu-modal-confirm"]//span[text()="确定"]')
@@ -180,7 +180,7 @@ class TestSchedPage:
         sched.click_save_button()
         ele = driver.find_elements(
             By.XPATH,
-            f'(//div[@class="ivu-radio-group ivu-radio-group-small ivu-radio-small ivu-radio-group-button"])[1]/label[text()="{name}"]',
+            f'//div[contains(@class,"ivu-radio-group-button")]/label[text()="{name}"]',
         )
         assert len(ele) == 0
         assert not sched.has_fail_message()
@@ -197,7 +197,7 @@ class TestSchedPage:
         sched.click_save_button()  # 点击保存
         sleep(1)
         addtext = sched.get_find_element_xpath(
-            f'(//div[@class="ivu-radio-group ivu-radio-group-small ivu-radio-small ivu-radio-group-button"])[1]/label[text()="{name}"]'
+            f'//div[contains(@class,"ivu-radio-group-button")]/label[text()="{name}"]'
         ).get_attribute('innerText')
         addtext1 = sched.get_find_element_xpath(
             '//ul[@class="ivu-tree-children" and @visible="visible"]/li/ul[last()]/li/span[2]'
@@ -422,7 +422,7 @@ class TestSchedPage:
         name = '33'
         # 选中为33的方案
         sched.click_button(
-            f'(//div[@class="ivu-radio-group ivu-radio-group-small ivu-radio-small ivu-radio-group-button"])[1]/label[text()="{name}"]'
+            f'//div[contains(@class,"ivu-radio-group-button")]/label[text()="{name}"]'
         )
         sched.click_del_schedbutton()  # 点击删除
         sched.click_button('//div[@class="ivu-modal-confirm"]//span[text()="确定"]')
@@ -431,7 +431,7 @@ class TestSchedPage:
         sched.click_save_button()
         ele = driver.find_elements(
             By.XPATH,
-            f'(//div[@class="ivu-radio-group ivu-radio-group-small ivu-radio-small ivu-radio-group-button"])[1]/label[text()="{name}"]',
+            f'//div[contains(@class,"ivu-radio-group-button")]/label[text()="{name}"]',
         )
         assert len(ele) == 0
         assert not sched.has_fail_message()
@@ -480,7 +480,7 @@ class TestSchedPage:
             sched.click_button(f'//span[text()="{name}"]/ancestor::span/preceding-sibling::span')
 
         addtext = sched.get_find_element_xpath(
-            f'(//div[@class="ivu-radio-group ivu-radio-group-small ivu-radio-small ivu-radio-group-button"])[1]/label[text()="{name}"]'
+            f'//div[contains(@class,"ivu-radio-group-button")]/label[text()="{name}"]'
         )
         addtext1 = sched.get_find_element_xpath(
             '//ul[@class="ivu-tree-children" and @visible="visible"]/li/ul[last()]/li/span[2]'
@@ -536,7 +536,7 @@ class TestSchedPage:
             sched.click_button(f'//span[text()="{name}"]/ancestor::span/preceding-sibling::span')
 
         addtext = sched.get_find_element_xpath(
-            f'(//div[@class="ivu-radio-group ivu-radio-group-small ivu-radio-small ivu-radio-group-button"])[1]/label[text()="{name}"]'
+            f'//div[contains(@class,"ivu-radio-group-button")]/label[text()="{name}"]'
         )
         addtext1 = sched.get_find_element_xpath(
             '//ul[@class="ivu-tree-children" and @visible="visible"]/li/ul[last()]/li/span[2]'
@@ -580,7 +580,7 @@ class TestSchedPage:
             sched.click_button(f'//span[text()="{name}"]/ancestor::span/preceding-sibling::span')
 
         addtext = sched.get_find_element_xpath(
-            f'(//div[@class="ivu-radio-group ivu-radio-group-small ivu-radio-small ivu-radio-group-button"])[1]/label[text()="{name}"]'
+            f'//div[contains(@class,"ivu-radio-group-button")]/label[text()="{name}"]'
         )
         addtext1 = sched.get_find_element_xpath(
             '//ul[@class="ivu-tree-children" and @visible="visible"]/li/ul[last()]/li/span[2]'
@@ -711,7 +711,7 @@ class TestSchedPage:
             '//div[span[text()="分派规则"]]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
         )
         sleep(2)
-        sched.click_button('(//i[@class="ivu-icon ivu-icon-md-add"])[last()]')
+        sched.click_button('//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-add"]')
         sleep(2)
         ele = sched.get_find_element_xpath(
             '(//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"])[1]'
@@ -794,9 +794,245 @@ class TestSchedPage:
         )
         assert not sched.has_fail_message()
 
-    @allure.story("属性设置-不填写数据不允许提交")
+    @allure.story("属性设置-分派规则-添加分派规则表达式")
     # @pytest.mark.run(order=1)
     def test_sched_rule3(self, login_to_sched):
+        driver = login_to_sched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        # 点击对话框
+        sched.click_button(
+            '//div[span[text()="分派规则"]]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
+        )
+        sched.click_button('//button[@title="添加"]')
+        sched.wait_for_loading_to_disappear()
+        sched.click_button('(//div[text()=" 高级 "])[1]')
+        # 首先，定位到你想要双击的元素
+        element_to_double_click = driver.find_element(
+            By.XPATH, '//span[text()="绝对值函数"]'
+        )
+        # 创建一个 ActionChains 对象
+        actions = ActionChains(driver)
+        # 双击命令
+        actions.double_click(element_to_double_click).perform()
+        sched.click_button(
+            '//div[@class="vxe-modal--box" and .//div[text()="代码设计器"]]//div[@class="vxe-modal--footer"]//span[text()="确定"]')
+        sched.enter_texts('//div[@class="ivu-form-item" and  ./label[text()="名称"]]//input', '策略方案自定义123')
+        sched.click_button('//div[@class="vxe-modal--box" and  .//label[text()="名称"]]//span[text()="确定"]')
+        message = sched.get_find_message()
+        assert message == "保存成功"
+        sched.click_button('//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-add"]')
+
+        ele = driver.find_elements(
+            By.XPATH,
+            '//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"]',
+        )
+        ele[2].click()
+        sched.click_button('(//li[text()="策略方案自定义123"])[last()]')
+        sele_text1 = ele[2].get_attribute("value")
+        ele[3].click()
+        sched.click_button('(//li[text()="升序"])[last()]')
+        sele_text2 = ele[3].get_attribute("value")
+        sched.click_ok_button()
+        sleep(2)
+        # 获取输入框数据
+        before_input = sched.get_find_element_xpath(
+            '//div[span[text()="分派规则"]]/following-sibling::div//p'
+        ).text
+        sched.get_after_value(name)
+        after_input = sched.get_find_element_xpath(
+            '//div[span[text()="分派规则"]]/following-sibling::div//p'
+        ).text
+        sched.right_refresh('计划方案管理')
+        assert (
+                before_input == after_input and 'Abs(-1),a' in before_input
+                and sele_text1 == "策略方案自定义123"
+                and sele_text2 == "升序"
+        )
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-分派规则-修改分派规则表达式")
+    # @pytest.mark.run(order=1)
+    def test_sched_rule4(self, login_to_sched):
+        driver = login_to_sched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        # 点击对话框
+        sched.click_button(
+            '//div[span[text()="分派规则"]]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
+        )
+        sched.click_button('(//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"])[3]')
+        sleep(0.5)
+        sched.click_button('(//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"])[3]')
+        sched.click_button('//button[@title="编辑"]')
+        sched.wait_for_loading_to_disappear()
+        sched.click_button('(//div[text()=" 高级 "])[1]')
+        # 首先，定位到你想要双击的元素
+        element_to_double_click = driver.find_element(
+            By.XPATH, '//span[text()="绝对值函数"]'
+        )
+        # 创建一个 ActionChains 对象
+        actions = ActionChains(driver)
+        # 双击命令
+        actions.double_click(element_to_double_click).perform()
+        sched.click_button(
+            '//div[@class="vxe-modal--box" and .//div[text()="代码设计器"]]//div[@class="vxe-modal--footer"]//span[text()="确定"]')
+        message = sched.get_find_message()
+        assert message == "保存成功"
+        ele = driver.find_elements(
+            By.XPATH,
+            '//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"]',
+        )
+        sele_text1 = ele[2].get_attribute("value")
+        sele_text2 = ele[3].get_attribute("value")
+        sched.click_ok_button()
+        sleep(2)
+        # 获取输入框数据
+        before_input = sched.get_find_element_xpath(
+            '//div[span[text()="分派规则"]]/following-sibling::div//p'
+        ).text
+        assert (
+                before_input and 'Abs(-1)Abs(-1),a' in before_input
+                and sele_text1 == "策略方案自定义123"
+                and sele_text2 == "升序"
+        )
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-分派规则-往上移动表达式")
+    # @pytest.mark.run(order=1)
+    def test_sched_rule5(self, login_to_sched):
+        driver = login_to_sched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 点击对话框
+        sched.click_button(
+            '//div[span[text()="分派规则"]]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
+        )
+        sched.click_button(
+            '(//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"])[3]')
+        sleep(0.5)
+        sched.click_button(
+            '(//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"])[3]')
+        sched.click_button('//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-arrow-up"]')
+
+        ele = driver.find_elements(
+            By.XPATH,
+            '//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"]',
+        )
+        sele_text1 = ele[0].get_attribute("value")
+        sele_text2 = ele[1].get_attribute("value")
+        sched.click_ok_button()
+        sleep(2)
+        # 获取输入框数据
+        before_input = sched.get_find_element_xpath(
+            '//div[span[text()="分派规则"]]/following-sibling::div//p'
+        ).text
+        sched.get_after_value(name)
+        after_input = sched.get_find_element_xpath(
+            '//div[span[text()="分派规则"]]/following-sibling::div//p'
+        ).text
+        sched.right_refresh('计划方案管理')
+        assert (
+                before_input == after_input and 'Abs(-1)Abs(-1),a;ME.Order.Priority,a' in before_input
+                and sele_text1 == "策略方案自定义123"
+                and sele_text2 == "升序"
+        )
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-分派规则-往下移动表达式")
+    # @pytest.mark.run(order=1)
+    def test_sched_rule6(self, login_to_sched):
+        driver = login_to_sched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        # 点击对话框
+        sched.click_button(
+            '//div[span[text()="分派规则"]]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
+        )
+        sched.click_button(
+            '(//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"])[1]')
+        sleep(0.5)
+        sched.click_button(
+            '(//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"])[1]')
+        sched.click_button(
+            '//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-arrow-down"]')
+
+        ele = driver.find_elements(
+            By.XPATH,
+            '//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"]',
+        )
+        sele_text1 = ele[2].get_attribute("value")
+        sele_text2 = ele[3].get_attribute("value")
+        sched.click_ok_button()
+        sleep(2)
+        # 获取输入框数据
+        before_input = sched.get_find_element_xpath(
+            '//div[span[text()="分派规则"]]/following-sibling::div//p'
+        ).text
+        assert (
+                before_input and 'ME.Order.Priority,a;Abs(-1)Abs(-1),a' in before_input
+                and sele_text1 == "策略方案自定义123"
+                and sele_text2 == "升序"
+        )
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-分派规则-删除表达式成功")
+    # @pytest.mark.run(order=1)
+    def test_sched_rule7(self, login_to_sched):
+        driver = login_to_sched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 点击对话框
+        sched.click_button(
+            '//div[span[text()="分派规则"]]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
+        )
+        sched.click_button(
+            '(//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"])[1]')
+        sleep(0.5)
+        sched.click_button(
+            '(//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"])[1]')
+        sched.click_button(
+            '//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-close"]')
+        sched.click_button('//div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]')
+        sleep(1)
+        sched.click_button(
+            '(//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"])[1]')
+        sleep(0.5)
+        sched.click_button(
+            '(//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="ivu-select-input"])[1]')
+        sched.click_button(
+            '//div[text()="分派规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-close"]')
+        sched.click_button('//div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]')
+        sleep(1)
+        sched.click_ok_button()
+        sleep(2)
+        # 获取输入框数据
+        before_input = sched.get_find_element_xpath(
+            '//div[span[text()="分派规则"]]/following-sibling::div//p'
+        ).text
+        sched.get_after_value(name)
+        after_input = sched.get_find_element_xpath(
+            '//div[span[text()="分派规则"]]/following-sibling::div//p'
+        ).text
+        sched.right_refresh('计划方案管理')
+        assert (
+                'ME.Order.Priority,a' not in before_input and ';Abs(-1)Abs(-1),a' not in before_input
+                and before_input == after_input
+        )
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-不填写数据不允许提交")
+    # @pytest.mark.run(order=1)
+    def test_sched_rule8(self, login_to_sched):
         driver = login_to_sched  # WebDriver 实例
         sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
         name = "排产方案(订单级)复制"
@@ -1126,6 +1362,26 @@ class TestSchedPage:
         assert "ME.Order_Type=='P'" in before_input
         assert not sched.has_fail_message()
 
+    @allure.story("属性设置-适用组合设置时间的设定，锁定订单间关联，越过分派结束时刻时，越过分派开始时刻时，越过最早开始时刻时，越过最迟结束时刻时，允许工作分割")
+    # @pytest.mark.run(order=1)
+    def test_sched_menu_options(self, login_to_sched):
+        driver = login_to_sched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        # 点击数字框
+        lists = ['适用组合设置时间的设定', '锁定订单间关联', '越过分派结束时刻时', '越过分派开始时刻时', '越过最早开始时刻时', '越过最迟结束时刻时', '允许工作分割', '制造时间计算']
+        sched.select_menu_options(lists)
+        before_input = sched.get_input_values(lists)
+        sched.get_after_value(name)
+        after_input = sched.get_input_values(lists)
+        sched.right_refresh('计划方案管理')
+        assert before_input == after_input and after_input == ['否', '是', '忽视', '忽视', '忽视', '忽视', '是、限于订单展开', '最长时间的资源']
+        assert all(after_input)
+        assert not sched.has_fail_message()
+
     @allure.story("属性设置-严格遵守后资源制约-开关开启")
     # @pytest.mark.run(order=1)
     def test_sched_resourceconstraints1(self, login_to_sched):
@@ -1204,25 +1460,30 @@ class TestSchedPage:
         sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
         sched.click_attribute_button()
         # 点击数字框
-        ele = sched.get_find_element_xpath(
-            '//div[span[text()="制造效率"]]/following-sibling::div//input'
+        sched.click_button(
+            '//div[span[text()="制造效率"]]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]'
         )
-        ele.send_keys(Keys.CONTROL, "a")
-        ele.send_keys(Keys.BACK_SPACE)
-        sched.enter_texts(
-            '//div[span[text()="制造效率"]]/following-sibling::div//input', "1aQ!~_-1+=0.8"
-        )
-        sleep(1)
+
+        # 点击添加
+        sched.click_button('//div[text()=" 高级 "]')
+
+        element = sched.get_find_element_xpath('//span[text()="绝对值函数"]')
+        actions = ActionChains(driver)
+        # 双击命令
+        actions.double_click(element).perform()
+        sched.click_ok_button()
+        sleep(2)
+        # 获取输入框数据
         before_input = sched.get_find_element_xpath(
-            '//div[span[text()="制造效率"]]/following-sibling::div//input'
-        ).get_attribute("value")
+            '//div[span[text()="制造效率"]]/following-sibling::div//p'
+        ).text
         sched.get_after_value(name)
         after_input = sched.get_find_element_xpath(
-            '//div[span[text()="制造效率"]]/following-sibling::div//input'
-        ).get_attribute("value")
+            '//div[span[text()="制造效率"]]/following-sibling::div//p'
+        ).text
         sched.right_refresh('计划方案管理')
         assert before_input == after_input
-        assert before_input == "110.8"
+        assert "Abs(-1)" in before_input
         assert not sched.has_fail_message()
 
     @allure.story("属性设置-新增资源选择策略")
@@ -1542,7 +1803,7 @@ class TestSchedPage:
         )
         assert not sched.has_fail_message()
 
-    @allure.story("分派前工作属性编辑和分派后工作属性编辑")
+    @allure.story("添加分派前工作属性编辑和分派后工作属性编辑表达式")
     # @pytest.mark.run(order=1)
     def test_sched_property_editing(self, login_to_sched):
         driver = login_to_sched  # WebDriver 实例
@@ -1564,6 +1825,30 @@ class TestSchedPage:
 
         sched.right_refresh('计划方案管理')
         assert "Abs(-1)" in after_input1 and "Abs(-1)" in after_input2
+        assert not sched.has_fail_message()
+
+    @allure.story("删除分派前工作属性编辑和分派后工作属性编辑表达式")
+    # @pytest.mark.run(order=1)
+    def test_sched_property_editing(self, login_to_sched):
+        driver = login_to_sched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        # 点击开关
+        sched.del_property_editing('分派前工作属性编辑')
+        sched.del_property_editing('分派后工作属性编辑')
+        sched.get_after_value(name)
+        after_input1 = sched.get_find_element_xpath(
+            '//div[span[text()="分派前工作属性编辑"]]/following-sibling::div//p'
+        ).text
+        after_input2 = sched.get_find_element_xpath(
+            '//div[span[text()="分派后工作属性编辑"]]/following-sibling::div//p'
+        ).text
+
+        sched.right_refresh('计划方案管理')
+        assert after_input1 == after_input2 == ''
         assert not sched.has_fail_message()
 
     @allure.story("属性设置-时间属性-分派开始时间")
@@ -1718,6 +2003,165 @@ class TestSchedPage:
         assert "ME.Parent.Work_StartTime+5h" in before_div_text == after_div_text
         assert not sched.has_fail_message()
 
+    @allure.story("属性设置-通用属性-修改方案代码名称成功")
+    # @pytest.mark.run(order=1)
+    def test_sched_general_updatecode(self, login_to_sched):
+        driver = login_to_sched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制"
+        after_name = "排产方案(订单级)复制ABC"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        sched.click_general_sched()
+        # 点击数字框
+        ele = sched.get_find_element_xpath(
+            '//div[span[text()="代码"]]/following-sibling::div//input'
+        )
+        ele.send_keys(Keys.CONTROL, "a")
+        ele.send_keys(Keys.BACK_SPACE)
+        sched.enter_texts(
+            '//div[span[text()="代码"]]/following-sibling::div//input', after_name
+        )
+        sleep(1)
+        before_input = sched.get_find_element_xpath(
+            '//div[span[text()="代码"]]/following-sibling::div//input'
+        ).get_attribute("value")
+        sched.get_after_value(after_name)
+        after_input = sched.get_find_element_xpath(
+            '//div[span[text()="代码"]]/following-sibling::div//input'
+        ).get_attribute("value")
+        title = sched.finds_elements(By.XPATH, f'//div[@class="vxe-modal--header-title" and text()="{after_name} · 属性设置"]')
+        sched.right_refresh('计划方案管理')
+        left_title = sched.finds_elements(By.XPATH, f'//ul[@visible="visible"]//ul//span[text()="{after_name}"]')
+        right_title = sched.finds_elements(By.XPATH, f'//div[contains(@class,"ivu-radio-group-button")]/label[text()="{after_name}"]')
+        assert before_input == after_input == after_name
+        assert len(title) == 1 and len(left_title) == 1 and len(right_title) == 1
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-通用属性-修改方案字体颜色成功")
+    # @pytest.mark.run(order=1)
+    def test_sched_general_updatecolor(self, login_to_sched):
+        driver = login_to_sched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制ABC"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        sched.click_general_sched()
+        sched.click_button('//div[span[text()="字体颜色"]]/following-sibling::div//div[@class="plancommand-color-bar"]')
+        ele = sched.get_find_element_xpath(
+            '//div[@class="ivu-color-picker-confirm"]//input[@class="ivu-input ivu-input-small"]'
+        )
+        ele.send_keys(Keys.CONTROL, "a")
+        ele.send_keys(Keys.BACK_SPACE)
+        sleep(1.5)
+        sched.enter_texts('//div[@class="ivu-color-picker-confirm"]//input[@class="ivu-input ivu-input-small"]', '#2D8CF0')
+        ele.send_keys(Keys.ENTER)
+        sleep(1)
+        sched.click_button('//div[@class="ivu-color-picker-confirm"]//span[text()="确定"]')
+        before_input = sched.get_find_element_xpath(
+            '//div[span[text()="字体颜色"]]/following-sibling::div//div[@class="plancommand-color-bar"]'
+        ).get_attribute("style")
+        sched.get_after_value(name)
+        after_input = sched.get_find_element_xpath(
+            '//div[span[text()="字体颜色"]]/following-sibling::div//div[@class="plancommand-color-bar"]'
+        ).get_attribute("style")
+        sched.right_refresh('计划方案管理')
+        left_title = sched.get_find_element_xpath(f'//ul[@visible="visible"]//ul//span[text()="{name}"]').get_attribute("style")
+        assert "rgb(45, 140, 240)" in left_title and "rgb(45, 140, 240)" in after_input and after_input == before_input
+        assert not sched.has_fail_message()
+
+    @allure.story("属性设置-通用属性-设置显示顺序成功")
+    # @pytest.mark.run(order=1)
+    def test_sched_general_displaySequence(self, login_to_sched):
+        driver = login_to_sched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = "排产方案(订单级)复制ABC"
+        # 选择排产方案(订单级)复制方案
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="{name}"]')
+        sched.click_attribute_button()
+        sched.click_general_sched()
+        ele = sched.get_find_element_xpath(
+            '//div[span[text()="显示顺序"]]/following-sibling::div//input'
+        )
+        ele.send_keys(Keys.CONTROL, "a")
+        ele.send_keys(Keys.BACK_SPACE)
+        sched.enter_texts(
+            '//div[span[text()="显示顺序"]]/following-sibling::div//input', '10'
+        )
+        sched.click_button('(//div[@class="vxe-modal--footer"]//span[text()="确定"])[1]')
+        sched.click_add_schedbutton()  # 点击添加方案
+        sched.enter_texts(
+            '//label[text()="名称"]/following-sibling::div//input', f"排产方案(订单级)复制ABCD"
+        )
+        sched.click_button('//div[label[text()="创建方式"]]//label[text()="预设标准命令"]')
+        sleep(1)
+        sched.click_button('(//div[@class="vxe-modal--footer"]//span[text()="确定"])[last()]')  # 点击确定
+        sleep(1)
+        sched.click_button(f'//ul[@visible="visible"]//ul//span[text()="排产方案(订单级)复制ABCD"]')
+        sched.click_attribute_button()
+        sched.click_general_sched()
+        ele = sched.get_find_element_xpath(
+            '//div[span[text()="显示顺序"]]/following-sibling::div//input'
+        )
+        ele.send_keys(Keys.CONTROL, "a")
+        ele.send_keys(Keys.BACK_SPACE)
+        sched.enter_texts(
+            '//div[span[text()="显示顺序"]]/following-sibling::div//input', '9'
+        )
+        sched.click_button('(//div[@class="vxe-modal--footer"]//span[text()="确定"])[1]')
+        sched.click_save_button()  # 点击保存
+
+        list_ = ["系统管理", "单元设置", "环境设置"]
+        for v in list_:
+            if v == "单元设置":
+                ele = sched.get_find_element_xpath('//li[.//span[text()="单元设置"]]').get_attribute('aria-expanded')
+                if ele != 'true':
+                    sched.click_button('(//span[text()="单元设置"])[1]')
+            else:
+                sched.click_button(f'(//span[text()="{v}"])[1]')
+        sleep(1)
+        # 点击勾选框
+        input_ele = sched.get_find_element_xpath('//label[text()=" 服务器"]/span')
+        if input_ele.get_attribute("class") == "ivu-radio":
+            sched.click_button('//label[text()=" 服务器"]/span')
+            sleep(1)
+            sched.click_button('//p[text()="保存"]')  # 点击保存
+
+        list_ = ["计划运行", "计算工作台", "计划计算"]
+        for v in list_:
+            if v == "计算工作台":
+                ele = sched.get_find_element_xpath('//li[.//span[text()="计算工作台"]]').get_attribute('aria-expanded')
+                if ele != 'true':
+                    sched.click_button('(//span[text()="计算工作台"])[1]')
+            else:
+                sched.click_button(f'(//span[text()="{v}"])[1]')
+
+        # 等待 el-loading-spinner 消失
+        WebDriverWait(driver, 10).until(
+            EC.invisibility_of_element_located((By.CLASS_NAME, "el-loading-spinner"))
+        )
+        target = WebDriverWait(driver, 10).until(
+            EC.element_to_be_clickable((By.XPATH, '//div[@class="vue-treeselect__control-arrow-container"]'))
+        )
+        element = driver.find_element(
+            By.CSS_SELECTOR, ".schedulingSchemeSelect"
+        )
+
+        WebDriverWait(driver, 10).until(
+            lambda d: "vue-treeselect--disabled" not in element.get_attribute("class")
+        )
+        sleep(3)
+        target.click()
+        element = sched.get_find_element_xpath('//div[@class="vue-treeselect__list"]/div[.//label[@title="排产方案(订单级)复制ABCD"]]/following-sibling::div//label').text
+        list_ = ["计划运行", "方案管理", "计划方案管理"]
+        for v in list_:
+            sched.click_button(f'(//span[text()="{v}"])[1]')
+        sched.right_refresh_1('计划方案管理')
+        assert element == "排产方案(订单级)复制ABC"
+        assert not sched.has_fail_message()
+
     @allure.story("添加复制测试方案，配置同步使用")
     # @pytest.mark.run(order=1)
     def test_sched_addrepeatsuccess2(self, login_to_sched):
@@ -1815,6 +2259,52 @@ class TestSchedPage:
         assert len(ele) == 0
         assert not sched.has_fail_message()
 
+    @allure.story("方案设置点击属性编辑点击删除命令成功")
+    # @pytest.mark.run(order=1)
+    def test_sched_delclick1(self, login_to_sched):
+        driver = login_to_sched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        name = [
+            "方案属性设置点击不报错",
+        ]
+        sched.right_refresh_1('计划方案管理')
+        ele = sched.get_find_element_xpath(
+            '//span[text()="计划方案库"]/ancestor::span/preceding-sibling::span'
+        ).get_attribute('class')
+        if 'ivu-tree-arrow-open' not in ele:
+            sched.click_button(
+                '//span[text()="计划方案库"]/ancestor::span/preceding-sibling::span'
+            )
+        sleep(1)
+
+        ele = sched.get_find_element_xpath(
+            f'//span[text()="{name[0]}"]/ancestor::span/preceding-sibling::span'
+        ).get_attribute('class')
+        if 'ivu-tree-arrow-open' not in ele:
+            sched.click_button(
+                f'//span[text()="{name[0]}"]/ancestor::span/preceding-sibling::span'
+            )
+        sched.click_button(f'//span[span[text()="{name[0]}"]]/parent::li//ul//span[text()="属性编辑"]')
+        sched.click_attribute_button()
+        tabs = ['订单属性  ', '工作属性  ', '资源属性  ', '品目属性  ']  # None表示当前页
+
+        for index, tab in enumerate(tabs, start=1):
+            logging.info(f"\n========== 第 {index} 次：{tab.strip()} ==========")
+            sched.click_button(f'//li[text()="{tab}"]')
+            sleep(3)
+            # 执行添加日历操作
+            sched.click_button('//div[p[text()="对象属性设置"]]//input')
+            sleep(1)
+            sched.click_button('//div[p[text()="对象属性设置"]]//i[@class="ivu-icon ivu-icon-md-close"]')
+            sched.click_button('//div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]')
+            sleep(1)
+
+        sched.click_button('//div[@class="vxe-modal--footer"]//span[text()="确定"]')
+        sched.click_save_button()
+        ele = sched.finds_elements(By.XPATH, '//i[@class="ivu-icon ivu-icon-ios-close-circle"]')
+        assert len(ele) == 0
+        assert not sched.has_fail_message()
+
     @allure.story("方案设置点击删除数据点击不报错")
     # @pytest.mark.run(order=1)
     def test_sched_click2(self, login_to_sched):
@@ -1849,12 +2339,12 @@ class TestSchedPage:
         sched.click_button(f'//span[span[text()="{name[0]}"]]/parent::li//ul//span[text()="删除数据"]')
         sched.click_attribute_button()
         sleep(2)
-        sched.click_button('(//i[@class="ivu-icon ivu-icon-md-add"])[last()]')
+        sched.click_button('//div[@class="vxe-modal--box" and  .//div[text()="删除数据"]]//i[@class="ivu-icon ivu-icon-md-add"]')
 
         sched.click_button('//div[@class="flex-1 overflow-hidden"]//input[@class="ivu-select-input"]')
         sched.click_button('//div[@class="flex-1 overflow-hidden"]//li[2]')
 
-        sched.click_button('//div[@class="flex-1 overflow-hidden"]//input[@placeholder="请输入"]/preceding-sibling::i')
+        sched.click_button('//div[@class="vxe-modal--box" and  .//div[text()="删除数据"]]//input[@placeholder="请输入"]/preceding-sibling::i')
         sched.wait_for_loading_to_disappear()
         element = sched.get_find_element_xpath('//span[text()="添加覆盖日历。"]')
         ActionChains(driver).double_click(element).perform()
@@ -1870,6 +2360,45 @@ class TestSchedPage:
         sched.click_save_button()
         ele = sched.finds_elements(By.XPATH, '//i[@class="ivu-icon ivu-icon-ios-close-circle"]')
         assert 'AddOCalendar(Me.OperationMainRes,#2006/10/01 00:00:00#,#2006/10/15 00:00:00#,1)' in input_value
+        assert len(ele) == 0
+        assert not sched.has_fail_message()
+
+    @allure.story("方案设置点击删除数据点击删除不报错")
+    # @pytest.mark.run(order=1)
+    def test_sched_delclick2(self, login_to_sched):
+        driver = login_to_sched  # WebDriver 实例
+        sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
+        sched.right_refresh_1('计划方案管理')
+        ele = sched.get_find_element_xpath(
+            '//span[text()="计划方案库"]/ancestor::span/preceding-sibling::span'
+        ).get_attribute('class')
+        if 'ivu-tree-arrow-open' not in ele:
+            sched.click_button(
+                '//span[text()="计划方案库"]/ancestor::span/preceding-sibling::span'
+            )
+        sleep(1)
+        name = [
+            "方案属性设置点击不报错",
+        ]
+
+        ele = sched.get_find_element_xpath(
+            f'//span[text()="{name[0]}"]/ancestor::span/preceding-sibling::span'
+        ).get_attribute('class')
+        if 'ivu-tree-arrow-open' not in ele:
+            sched.click_button(
+                f'//span[text()="{name[0]}"]/ancestor::span/preceding-sibling::span'
+            )
+        sched.click_button(f'//span[span[text()="{name[0]}"]]/parent::li//ul//span[text()="删除数据"]')
+        sched.click_attribute_button()
+        sleep(2)
+        sched.click_button('//div[@class="vxe-modal--box" and  .//div[text()="删除数据"]]//input[@placeholder="请输入"]')
+        sleep(1)
+        sched.click_button('//div[@class="vxe-modal--box" and  .//div[text()="删除数据"]]//i[@class="ivu-icon ivu-icon-md-close"]')
+        sched.click_button('//div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]')
+        sleep(1)
+        sched.click_button('//div[@class="vxe-modal--footer"]//span[text()="确定"]')
+        sched.click_save_button()
+        ele = sched.finds_elements(By.XPATH, '//i[@class="ivu-icon ivu-icon-ios-close-circle"]')
         assert len(ele) == 0
         assert not sched.has_fail_message()
 
@@ -1951,7 +2480,7 @@ class TestSchedPage:
     def test_sched_delsched3(self, login_to_sched):
         driver = login_to_sched  # WebDriver 实例
         sched = SchedPage(driver)  # 用 driver 初始化 SchedPage
-        names = ["排产方案(订单级)复制", "方案属性设置点击不报错", "shiftCommand", "ctrlCommand"]
+        names = ["排产方案(订单级)复制ABC", "排产方案(订单级)复制ABCD", "方案属性设置点击不报错", "shiftCommand", "ctrlCommand"]
         sched.del_all_sched(names)
 
         xpath = '(//div[contains(@class,"ivu-radio-group-button")])[1]/label'
@@ -1969,14 +2498,14 @@ class TestSchedPage:
         for v in list_:
             expression.click_button(f'(//span[text()="{v}"])[1]')
 
-        value = ['策略方案自定义11']
+        value = ['策略方案自定义11', '策略方案自定义123']
         expression.del_all(xpath='//div[div[p[text()="名称"]]]//input', value=value)
         ele = expression.get_find_element_xpath('//div[div[p[text()="名称"]]]//input')
         ele.send_keys(Keys.CONTROL, "a")
         ele.send_keys(Keys.DELETE)
         itemdata = [
             driver.find_elements(By.XPATH, f'//tr[./td[2][.//span[text()="{v}"]]]/td[2]')
-            for v in value[:1]
+            for v in value[:2]
         ]
         assert all(len(elements) == 0 for elements in itemdata)
         assert not expression.has_fail_message()

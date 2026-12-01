@@ -942,7 +942,8 @@ class TestCalendarPage:
             "innerText")
         ele22 = calendar.get_find_element_xpath('(//table[@class="vxe-table--body"]//tr[2]/td[2])[1]').get_attribute(
             "innerText")
-        assert ele1 == ele11 and ele2 == ele22
+        assert '1没有数据修改1' in ele11 and '1没有数据修改1' in ele22
+        assert '1没有数据修改1' == ele1 and '1没有数据修改12' == ele2
         assert not calendar.has_fail_message()
         before_data = calendar.get_find_element_xpath('(//span[contains(text(),"条记录")])[1]').text
         before_count = int(re.search(r'\d+', before_data).group())
@@ -977,7 +978,8 @@ class TestCalendarPage:
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
         sleep(1)
-        eles = calendar.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
+        sleep(1)
+        eles = calendar.finds_elements(By.XPATH, '//table[@xid="2"]//tr//td[2]')
         eles = [ele.text for ele in eles]
         calendar.right_refresh('生产日历')
         assert all(before_data in ele for ele in eles)

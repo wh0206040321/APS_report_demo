@@ -822,6 +822,7 @@ class TestChangeIPage:
         )
         # 点击修改按钮
         changeI.click_edi_button()
+        sleep(1)
 
         # 优先度
         random_int = random.randint(1, 100)
@@ -980,7 +981,8 @@ class TestChangeIPage:
             changeI.click_button('//div[@class="filter-btn-bar"]/button')
         sleep(1)
         changeI.click_button('//p[text()="资源"]/ancestor::div[2]/div[3]//input')
-        eles = changeI.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr//td[2]')
+        sleep(1)
+        eles = changeI.finds_elements(By.XPATH, '(//table[@class="vxe-table--body"])[2]//tr/td[2]')
         changeI.right_refresh('物品切换')
         assert len(eles) == 0
         assert not changeI.has_fail_message()
@@ -1192,7 +1194,8 @@ class TestChangeIPage:
         changeI.click_button('//p[text()="资源"]/ancestor::div[2]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
-        eles = changeI.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
+        sleep(1)
+        eles = changeI.finds_elements(By.XPATH, '//table[@xid="2"]//tr//td[2]')
         eles = [ele.text for ele in eles]
         changeI.right_refresh('物品切换')
         assert all(before_data in ele for ele in eles)

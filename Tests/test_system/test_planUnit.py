@@ -938,6 +938,7 @@ class TestPlanUnitPage:
         unit.click_button('//p[text()="计划单元"]/ancestor::div[2]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         eles = unit.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
         eles = [ele.text for ele in eles]
         unit.right_refresh('计划单元')

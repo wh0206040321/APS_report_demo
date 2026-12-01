@@ -575,7 +575,7 @@ class TestUserRolePage:
 
         user.wait_for_loadingbox()
         profile_icon = user.get_find_element_xpath(
-            f'//span[@title="1测试计划单元小日程"]'
+            f'//div[@class="unitCodeBox" and contains(text(),"1测试计划单元小日程")]'
         )
         assert profile_icon.is_displayed()
         user.click_button('//div[@class="flex-alignItems-center"]')
@@ -727,7 +727,7 @@ class TestUserRolePage:
 
         user.wait_for_loadingbox()
         num_ = len(user.finds_elements(By.XPATH, f'//div[@class="listDivCon"]/div'))
-        swich_name = user.get_find_element_xpath(f'(//div[@class="ivu-dropdown-rel"]//span)[1]').text
+        swich_name = user.get_find_element_xpath(f'//div[@class="unitCodeBox"]').text
         user.click_button('//div[@class="flex-alignItems-center"]')
         user.click_button('//ul/li/div[text()=" 注销 "]')
         page.login(date_driver.username, date_driver.password, date_driver.planning)
@@ -992,7 +992,9 @@ class TestUserRolePage:
         sleep(1)
         user.enter_texts('//div[div[p[text()="角色代码"]]]//input', name1)
         sleep(1)
-        user.click_button('//table[@class="vxe-table--body"]//tr/td[2]//span[@class="vxe-cell--checkbox is--checked"]')
+        ele = user.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr/td[2]//span[@class="vxe-cell--checkbox is--checked"]')
+        if len(ele) == 1:
+            user.click_button('//table[@class="vxe-table--body"]//tr/td[2]//span[@class="vxe-cell--checkbox is--checked"]')
         ele = user.get_find_element_xpath(
             '//div[div[p[text()="角色代码"]]]//input')
         ele.send_keys(Keys.CONTROL, 'a')
@@ -1000,7 +1002,11 @@ class TestUserRolePage:
         sleep(1)
         user.enter_texts('//div[div[p[text()="角色代码"]]]//input', name2)
         sleep(1)
-        user.click_button('//table[@class="vxe-table--body"]//tr/td[2]//span[@class="vxe-cell--checkbox is--checked"]')
+        ele = user.finds_elements(By.XPATH,
+                                  '//table[@class="vxe-table--body"]//tr/td[2]//span[@class="vxe-cell--checkbox is--checked"]')
+        if len(ele) == 1:
+            user.click_button(
+                '//table[@class="vxe-table--body"]//tr/td[2]//span[@class="vxe-cell--checkbox is--checked"]')
         user.click_all_button("保存")
         user.get_find_message()
 
@@ -1043,6 +1049,7 @@ class TestUserRolePage:
         driver = login_to_userrole  # WebDriver 实例
         user = UserRolePage(driver)  # 用 driver 初始化 UserRolePage
         adds = AddsPages(driver)
+        user.right_refresh('用户权限管理')
 
         user.click_button('(//span[text()="用户权限管理"])[1]')
         user.wait_for_loading_to_disappear()

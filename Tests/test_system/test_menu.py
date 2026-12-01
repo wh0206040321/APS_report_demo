@@ -937,6 +937,7 @@ class TestSMenuPage:
         menu.click_button('//div[div[span[text()=" 组件代码"]]]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         eles = menu.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
         eles = [ele.text for ele in eles]
         menu.right_refresh('菜单组件')

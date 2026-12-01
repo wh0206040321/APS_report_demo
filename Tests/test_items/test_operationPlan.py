@@ -177,6 +177,8 @@ class TestOperationPlanPage:
         operationPlan.click_button('//p[text()="资源代码"]/ancestor::div[2]//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
+        sleep(1)
         eles = operationPlan.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[3]')
         eles = [ele.get_attribute("innerText") for ele in eles]
         operationPlan.right_refresh('工作指示发布')
@@ -296,7 +298,7 @@ class TestOperationPlanPage:
         operationPlan.click_inputbutton()
         # 选择当前日期（点击带有 today 和 focused 样式的日期单元格）
         operationPlan.click_button(
-            '//span[contains(@class,"ivu-date-picker-cells-cell-today")]/preceding-sibling::span[1]'
+            '//span[contains(@class,"ivu-date-picker-cells-cell-today")]/preceding-sibling::span[2]'
         )
         # 点击下月按钮
         operationPlan.click_button('(//span[@class="ivu-picker-panel-icon-btn ivu-date-picker-next-btn ivu-date-picker-next-btn-arrow"])[2]/i')

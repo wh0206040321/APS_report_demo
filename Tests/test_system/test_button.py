@@ -645,6 +645,7 @@ class TestSButtonPage:
         button.click_button('//div[p[text()="按钮代码"]]/following-sibling::div//input')
         sleep(1)
         ActionChains(driver).key_down(Keys.CONTROL).send_keys('v').key_up(Keys.CONTROL).perform()
+        sleep(1)
         eles = button.finds_elements(By.XPATH, '//table[@class="vxe-table--body"]//tr[2]//td[2]')
         eles = [ele.text for ele in eles]
         button.right_refresh('工具栏按钮管理')
