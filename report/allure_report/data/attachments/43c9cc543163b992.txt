@@ -1,0 +1,184 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_user_addall
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="用户权限管理"])[1]
+[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
+[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="flex-alignItems-center background-ffffff h-36px w-b-100 m-l-12 toolbar-container"]//p[text()="新增"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[33mWARNING [0m root:base_page.py:376 输入失败：Message: element not interactable
+  (Session info: chrome=142.0.7444.60)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6d419fe35
+	0x7ff6d419fe90
+	0x7ff6d3f211a5
+	0x7ff6d3f73533
+	0x7ff6d3f713ba
+	0x7ff6d3fa265a
+	0x7ff6d3f6c7a6
+	0x7ff6d3fcb61b
+	0x7ff6d3f6ac6d
+	0x7ff6d3f6bae3
+	0x7ff6d446a10d
+	0x7ff6d446448a
+	0x7ff6d4485157
+	0x7ff6d41ba81e
+	0x7ff6d41c262f
+	0x7ff6d41a9324
+	0x7ff6d41a94df
+	0x7ff6d418ee88
+	0x7ff87db97374
+	0x7ff87dffcc91
+
+[33mWARNING [0m root:base_page.py:376 输入失败：Message: element not interactable
+  (Session info: chrome=142.0.7444.60)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6d419fe35
+	0x7ff6d419fe90
+	0x7ff6d3f211a5
+	0x7ff6d3f73533
+	0x7ff6d3f713ba
+	0x7ff6d3fa265a
+	0x7ff6d3f6c7a6
+	0x7ff6d3fcb61b
+	0x7ff6d3f6ac6d
+	0x7ff6d3f6bae3
+	0x7ff6d446a10d
+	0x7ff6d446448a
+	0x7ff6d4485157
+	0x7ff6d41ba81e
+	0x7ff6d41c262f
+	0x7ff6d41a9324
+	0x7ff6d41a94df
+	0x7ff6d418ee88
+	0x7ff87db97374
+	0x7ff87dffcc91
+
+[33mWARNING [0m root:base_page.py:384 未配置 DEEPSEEK_API_KEY，跳过 AI 修复
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：11testVG
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：11testVG
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：11testVG
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：11testVG
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1234Qwer
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1234Qwer
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1121@qq.com
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="用户类型"]]//i
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()="计划用户"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="账户类型"]]//i
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()="域账户"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="指定登录方式"]]//i
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()="账号密码"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="允许多地同时登录"]]/div/label
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="是否锁定"]]/div/label
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="是否禁用"]]/div/label
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[@class="vxe-table--body"]//tr[1]/td[2]/div/span)[2]
+[1m[31mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
+[33mWARNING [0m root:base_page.py:308 未配置 DEEPSEEK_API_KEY，跳过 AI 修复
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：13712367899
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：13712367899
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="用户有效日期"]]//input
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-date-picker-cells"]/span[@class="ivu-date-picker-cells-cell ivu-date-picker-cells-cell-today ivu-date-picker-cells-focused"]/following-sibling::span
+[1m[31mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
+[33mWARNING [0m root:base_page.py:308 未配置 DEEPSEEK_API_KEY，跳过 AI 修复
+[32mINFO    [0m conftest:conftest.py:117 🎬 录屏已在进行中，跳过启动: test_user_addall
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="用户权限管理"])[1]
+[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
+[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="flex-alignItems-center background-ffffff h-36px w-b-100 m-l-12 toolbar-container"]//p[text()="新增"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[33mWARNING [0m root:base_page.py:376 输入失败：Message: element not interactable
+  (Session info: chrome=142.0.7444.60)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6d419fe35
+	0x7ff6d419fe90
+	0x7ff6d3f211a5
+	0x7ff6d3f73533
+	0x7ff6d3f713ba
+	0x7ff6d3fa265a
+	0x7ff6d3f6c7a6
+	0x7ff6d3fcb61b
+	0x7ff6d3f6ac6d
+	0x7ff6d3f6bae3
+	0x7ff6d446a10d
+	0x7ff6d446448a
+	0x7ff6d4485157
+	0x7ff6d41ba81e
+	0x7ff6d41c262f
+	0x7ff6d41a9324
+	0x7ff6d41a94df
+	0x7ff6d418ee88
+	0x7ff87db97374
+	0x7ff87dffcc91
+
+[33mWARNING [0m root:base_page.py:376 输入失败：Message: element not interactable
+  (Session info: chrome=142.0.7444.60)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6d419fe35
+	0x7ff6d419fe90
+	0x7ff6d3f211a5
+	0x7ff6d3f73533
+	0x7ff6d3f713ba
+	0x7ff6d3fa265a
+	0x7ff6d3f6c7a6
+	0x7ff6d3fcb61b
+	0x7ff6d3f6ac6d
+	0x7ff6d3f6bae3
+	0x7ff6d446a10d
+	0x7ff6d446448a
+	0x7ff6d4485157
+	0x7ff6d41ba81e
+	0x7ff6d41c262f
+	0x7ff6d41a9324
+	0x7ff6d41a94df
+	0x7ff6d418ee88
+	0x7ff87db97374
+	0x7ff87dffcc91
+
+[33mWARNING [0m root:base_page.py:384 未配置 DEEPSEEK_API_KEY，跳过 AI 修复
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：11testVG
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：11testVG
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：11testVG
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：11testVG
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1234Qwer
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1234Qwer
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1121@qq.com
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="用户类型"]]//i
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()="计划用户"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="账户类型"]]//i
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()="域账户"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="指定登录方式"]]//i
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()="账号密码"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="允许多地同时登录"]]/div/label
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="是否锁定"]]/div/label
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="是否禁用"]]/div/label
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[@class="vxe-table--body"]//tr[1]/td[2]/div/span)[2]
+[1m[31mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
+[33mWARNING [0m root:base_page.py:308 未配置 DEEPSEEK_API_KEY，跳过 AI 修复
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：13712367899
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：13712367899
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="用户有效日期"]]//input
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-date-picker-cells"]/span[@class="ivu-date-picker-cells-cell ivu-date-picker-cells-cell-today ivu-date-picker-cells-focused"]/following-sibling::span
+[1m[31mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
+[33mWARNING [0m root:base_page.py:308 未配置 DEEPSEEK_API_KEY，跳过 AI 修复

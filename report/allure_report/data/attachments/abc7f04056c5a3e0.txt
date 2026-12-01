@@ -1,0 +1,26 @@
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：hongaoqing
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1234qweR
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-select-head-flex"]/input
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()="金属（演示）"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //button[contains(@class, "ivu-btn-primary")]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="系统管理"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="系统设置"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="平台监控"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_monitor_select3
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-date-picker-rel"]//input[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[contains(@class,"ivu-date-picker-cells-cell-today")])[1]/preceding-sibling::span[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="ivu-picker-confirm"])[1]//span[contains(text(),"确定")]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //button//span[text()="查询"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //i[@class="ivu-icon ivu-icon-ios-close-circle"]
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //div[@class="ivu-modal-content"]//div[text()=" 对不起,在处理您的请求期间,产生了一个服务器内部错误! "]
+[32mINFO    [0m root:driver_manager.py:56 🛑 已从实例池移除并关闭 driver：1946150543872

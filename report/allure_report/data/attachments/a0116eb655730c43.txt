@@ -1,0 +1,17 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_operationPlan_selectfail2
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[@class="ivu-input-suffix"])[2]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //i[@class="ivu-icon ivu-icon-ios-arrow-back"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//em[text()="1"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//em[text()="28"])[last()]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //button[@class="ivu-btn ivu-btn-primary ivu-btn-small"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="查询"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="scroll-body"]/div[.//div[text()=" 工作指示发布 "]]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()=" 刷新"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //div[@class="ivu-modal-content"]//div[text()=" 对不起,在处理您的请求期间,产生了一个服务器内部错误! "]

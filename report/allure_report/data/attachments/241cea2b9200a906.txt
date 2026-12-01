@@ -1,0 +1,42 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_environment_all_checkbox2
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="物料同步检查:"]]/div//input
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="物料同步检查:"]]/div/label/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="资源同步检查:"]]/div//input
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="资源同步检查:"]]/div/label/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="订单同步检查:"]]/div//input
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="订单同步检查:"]]/div/label/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="变更使用时间:"]]/div//input
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="变更使用时间:"]]/div/label/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="内部函数基于日期和日境界时刻进行计算:"]]/div//input
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="内部函数基于日期和日境界时刻进行计算:"]]/div/label/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="工作表移动后全固定:"]]/div//input
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="工作表移动后全固定:"]]/div/label/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="甘特图排程二次确认:"]]/div//input
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="甘特图排程二次确认:"]]/div/label/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="物料同步检查:"]]/div//input
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="资源同步检查:"]]/div//input
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="订单同步检查:"]]/div//input
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="变更使用时间:"]]/div//input
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="内部函数基于日期和日境界时刻进行计算:"]]/div//input
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="工作表移动后全固定:"]]/div//input
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="甘特图排程二次确认:"]]/div//input
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="保存"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="scroll-body"]/div[.//div[text()=" 环境设置 "]]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()=" 刷新"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="物料同步检查:"]]/div//input
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="资源同步检查:"]]/div//input
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="订单同步检查:"]]/div//input
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="变更使用时间:"]]/div//input
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="内部函数基于日期和日境界时刻进行计算:"]]/div//input
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="工作表移动后全固定:"]]/div//input
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="甘特图排程二次确认:"]]/div//input
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //div[@class="ivu-modal-content"]//div[text()=" 对不起,在处理您的请求期间,产生了一个服务器内部错误! "]

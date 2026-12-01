@@ -1,0 +1,22 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_affairs_process_update1
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="scroll-body"]/div[.//div[text()=" 事务管理 "]]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()=" 刷新"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@id="tab-flow"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[@class="el-table__body"]//tr[td[3][div[text()="测试流程7"]]])[2]/td[last()]//span[text()="编辑"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：测试流程8
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：修改分类
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="footer"]//span[text()="保存"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="scroll-body"]/div[.//div[text()=" 事务管理 "]]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()=" 刷新"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@id="tab-flow"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[@class="el-table__body"]//tr[td[3][div[text()="测试流程8"]]])[2]/td[last()]//span[text()="编辑"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="名称"]]/div//input
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[label[text()="分类"]]/div//input
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //div[@class="ivu-modal-content"]//div[text()=" 对不起,在处理您的请求期间,产生了一个服务器内部错误! "]

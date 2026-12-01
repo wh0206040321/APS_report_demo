@@ -1,0 +1,92 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_role_success1
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="flex-alignItems-center background-ffffff h-36px w-b-100 m-l-12 toolbar-container"]//p[text()="新增"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1测试角色代码1
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1测试角色代码1
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="计划单元名称"]]//div[@class="ivu-select-selection"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="计划单元名称"]]//li[text()="1测试A"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //div[@class="role-permission-tree ivu-tree"]//li/label/span
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[2]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[3]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[4]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[5]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[6]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[7]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[8]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[9]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[10]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[11]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[12]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[13]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[14]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[15]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[16]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[17]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[18]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[19]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[20]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[21]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="role-permission-tree ivu-tree"]//li/label/span)[22]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="flex-alignItems-center background-ffffff h-36px w-b-100 m-l-12 toolbar-container"]//p[text()="保存"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="scroll-body"]/div[.//div[text()=" 角色管理 "]]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()=" 刷新"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[div[p[text()="角色代码"]]]//input
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1测试角色代码1
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //table[@class="vxe-table--body"]//tr/td[2]//span[text()="1测试角色代码1"]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="用户权限管理"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：hongaoqing
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[@class="vxe-table--body"]//span[text()="hongaoqing"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="flex-alignItems-center background-ffffff h-36px w-b-100 m-l-12 toolbar-container"]//p[text()="编辑"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[div[p[text()="角色代码"]]]//input
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1测试角色代码1
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[@class="vxe-table--body"]//tr[1]/td[2]/div/span)[2]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="flex-alignItems-center background-ffffff h-36px w-b-100 m-l-12 toolbar-container"]//p[text()="保存"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="scroll-body"]/div[.//div[text()=" 用户权限管理 "]]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()=" 刷新"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：hongaoqing
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[@class="vxe-table--body"]//span[text()="hongaoqing"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[div[p[text()="角色代码"]]]//input
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1测试角色代码1
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = (//table[@class="vxe-table--body"]//tr[1]/td[2]/div/span)[2]
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：hongaoqing
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[div[p[text()="角色代码"]]]//input
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1测试角色代码1
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[@class="vxe-table--body"]//span[text()="hongaoqing"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //span[@title="金属（演示）"]
+[1m[31mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
+[33mWARNING [0m root:base_page.py:308 未配置 DEEPSEEK_API_KEY，跳过 AI 修复

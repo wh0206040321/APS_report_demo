@@ -1,0 +1,12 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_user_t1
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="flex-alignItems-center background-ffffff h-36px w-b-100 m-l-12 toolbar-container"]//p[text()="新增"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1user2
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1user2
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：Qw123456
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：Qw123456
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="用户有效日期"]]//input
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="ivu-date-picker-cells"]/span[@class="ivu-date-picker-cells-cell ivu-date-picker-cells-cell-today ivu-date-picker-cells-focused"]/following-sibling::span)[2]
+[1m[31mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
+[33mWARNING [0m root:base_page.py:308 未配置 DEEPSEEK_API_KEY，跳过 AI 修复

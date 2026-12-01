@@ -1,0 +1,25 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_itemgroup_editnamesuccess
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //tr[./td[2][.//span[text()="1测试A"]]]/td[2]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="编辑"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1测试A3
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = (//label[text()="物料组名称"])[1]/parent::div//input
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//label[text()="自动补充标志"])[1]/parent::div//input[@class="ivu-select-input"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()="是(库存+1对1制造)"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = (//label[text()="自动补充标志"])[1]/parent::div//input[@class="ivu-select-input"]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//label[text()="关联条件"])[1]/parent::div//i
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[text()=" 标准登录 "])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="vxe-modal--footer"]//span[text()="确定"])[2]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = (//label[text()="关联条件"])[1]/parent::div//input
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="vxe-modal--footer"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //tr[./td[2][.//span[text()="1测试A"]]]/td[3]/div
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //tr[./td[2][.//span[text()="1测试A"]]]/td[8]/div
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //tr[./td[2][.//span[text()="1测试A"]]]/td[10]/div
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //div[@class="ivu-modal-content"]//div[text()=" 对不起,在处理您的请求期间,产生了一个服务器内部错误! "]

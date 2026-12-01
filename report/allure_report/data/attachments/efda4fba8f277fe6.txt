@@ -1,0 +1,62 @@
+[32mINFO    [0m conftest:conftest.py:117 🎬 录屏已在进行中，跳过启动: test_WorkCalendar_selectcodesuccess
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：hongaoqing
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1234qweR
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-select-head-flex"]/input
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()="金属（演示）"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //button[contains(@class, "ivu-btn-primary")]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="物控管理"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="物控基础数据"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="物控工作日历"])[1]
+[1m[31mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
+[33mWARNING [0m root:base_page.py:308 未配置 DEEPSEEK_API_KEY，跳过 AI 修复
+[33mWARNING [0m conftest:conftest.py:205 [DEBUG] fixture_setup failed: login_to_item
+[32mINFO    [0m conftest:conftest.py:86 [DEBUG] try_capture for Tests_test_material_test_materialWorkCalendar.py, driver_id=1946054080256, alive=True
+[32mINFO    [0m conftest:conftest.py:73 [Tests_test_material_test_materialWorkCalendar.py] 截图已保存：D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088230.png
+[32mINFO    [0m conftest:conftest.py:74 [Tests_test_material_test_materialWorkCalendar.py] 截图时间：20261118_033448
+[32mINFO    [0m conftest:conftest.py:90 [DEBUG] 截图成功: Tests_test_material_test_materialWorkCalendar.py, 文件路径: D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088230.png
+[32mINFO    [0m conftest:conftest.py:86 [DEBUG] try_capture for Tests_test_material_test_materialWorkCalendar.py, driver_id=1946011947728, alive=True
+[32mINFO    [0m conftest:conftest.py:73 [Tests_test_material_test_materialWorkCalendar.py] 截图已保存：D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088335.png
+[32mINFO    [0m conftest:conftest.py:74 [Tests_test_material_test_materialWorkCalendar.py] 截图时间：20261118_033448
+[32mINFO    [0m conftest:conftest.py:90 [DEBUG] 截图成功: Tests_test_material_test_materialWorkCalendar.py, 文件路径: D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088335.png
+[32mINFO    [0m conftest:conftest.py:86 [DEBUG] try_capture for Tests_test_material_test_materialWorkCalendar.py, driver_id=1946123702896, alive=True
+[32mINFO    [0m conftest:conftest.py:73 [Tests_test_material_test_materialWorkCalendar.py] 截图已保存：D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088464.png
+[32mINFO    [0m conftest:conftest.py:74 [Tests_test_material_test_materialWorkCalendar.py] 截图时间：20261118_033448
+[32mINFO    [0m conftest:conftest.py:90 [DEBUG] 截图成功: Tests_test_material_test_materialWorkCalendar.py, 文件路径: D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088464.png
+[32mINFO    [0m conftest:conftest.py:86 [DEBUG] try_capture for Tests_test_material_test_materialWorkCalendar.py, driver_id=1946044753392, alive=True
+[32mINFO    [0m conftest:conftest.py:73 [Tests_test_material_test_materialWorkCalendar.py] 截图已保存：D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088578.png
+[32mINFO    [0m conftest:conftest.py:74 [Tests_test_material_test_materialWorkCalendar.py] 截图时间：20261118_033448
+[32mINFO    [0m conftest:conftest.py:90 [DEBUG] 截图成功: Tests_test_material_test_materialWorkCalendar.py, 文件路径: D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088578.png
+[32mINFO    [0m conftest:conftest.py:86 [DEBUG] try_capture for Tests_test_material_test_materialWorkCalendar.py, driver_id=1946150543392, alive=True
+[32mINFO    [0m conftest:conftest.py:73 [Tests_test_material_test_materialWorkCalendar.py] 截图已保存：D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088696.png
+[32mINFO    [0m conftest:conftest.py:74 [Tests_test_material_test_materialWorkCalendar.py] 截图时间：20261118_033448
+[32mINFO    [0m conftest:conftest.py:90 [DEBUG] 截图成功: Tests_test_material_test_materialWorkCalendar.py, 文件路径: D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088696.png
+[32mINFO    [0m conftest:conftest.py:86 [DEBUG] try_capture for Tests_test_material_test_materialWorkCalendar.py, driver_id=1946055595568, alive=True
+[32mINFO    [0m conftest:conftest.py:73 [Tests_test_material_test_materialWorkCalendar.py] 截图已保存：D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088815.png
+[32mINFO    [0m conftest:conftest.py:74 [Tests_test_material_test_materialWorkCalendar.py] 截图时间：20261118_033448
+[32mINFO    [0m conftest:conftest.py:90 [DEBUG] 截图成功: Tests_test_material_test_materialWorkCalendar.py, 文件路径: D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088815.png
+[32mINFO    [0m conftest:conftest.py:86 [DEBUG] try_capture for Tests_test_material_test_materialWorkCalendar.py, driver_id=1946069387488, alive=True
+[32mINFO    [0m conftest:conftest.py:73 [Tests_test_material_test_materialWorkCalendar.py] 截图已保存：D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088942.png
+[32mINFO    [0m conftest:conftest.py:74 [Tests_test_material_test_materialWorkCalendar.py] 截图时间：20261118_033448
+[32mINFO    [0m conftest:conftest.py:90 [DEBUG] 截图成功: Tests_test_material_test_materialWorkCalendar.py, 文件路径: D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033448_1794944088942.png
+[32mINFO    [0m conftest:conftest.py:86 [DEBUG] try_capture for Tests_test_material_test_materialWorkCalendar.py, driver_id=1946054432736, alive=True
+[32mINFO    [0m conftest:conftest.py:73 [Tests_test_material_test_materialWorkCalendar.py] 截图已保存：D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033449_1794944089057.png
+[32mINFO    [0m conftest:conftest.py:74 [Tests_test_material_test_materialWorkCalendar.py] 截图时间：20261118_033449
+[32mINFO    [0m conftest:conftest.py:90 [DEBUG] 截图成功: Tests_test_material_test_materialWorkCalendar.py, 文件路径: D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033449_1794944089057.png
+[32mINFO    [0m conftest:conftest.py:86 [DEBUG] try_capture for Tests_test_material_test_materialWorkCalendar.py, driver_id=1946054560160, alive=True
+[32mINFO    [0m conftest:conftest.py:73 [Tests_test_material_test_materialWorkCalendar.py] 截图已保存：D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033449_1794944089174.png
+[32mINFO    [0m conftest:conftest.py:74 [Tests_test_material_test_materialWorkCalendar.py] 截图时间：20261118_033449
+[32mINFO    [0m conftest:conftest.py:90 [DEBUG] 截图成功: Tests_test_material_test_materialWorkCalendar.py, 文件路径: D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033449_1794944089174.png
+[32mINFO    [0m conftest:conftest.py:86 [DEBUG] try_capture for Tests_test_material_test_materialWorkCalendar.py, driver_id=1946044750608, alive=True
+[32mINFO    [0m conftest:conftest.py:73 [Tests_test_material_test_materialWorkCalendar.py] 截图已保存：D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033449_1794944089280.png
+[32mINFO    [0m conftest:conftest.py:74 [Tests_test_material_test_materialWorkCalendar.py] 截图时间：20261118_033449
+[32mINFO    [0m conftest:conftest.py:90 [DEBUG] 截图成功: Tests_test_material_test_materialWorkCalendar.py, 文件路径: D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033449_1794944089280.png
+[32mINFO    [0m conftest:conftest.py:86 [DEBUG] try_capture for Tests_test_material_test_materialWorkCalendar.py, driver_id=1946054517536, alive=True
+[32mINFO    [0m conftest:conftest.py:73 [Tests_test_material_test_materialWorkCalendar.py] 截图已保存：D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033449_1794944089398.png
+[32mINFO    [0m conftest:conftest.py:74 [Tests_test_material_test_materialWorkCalendar.py] 截图时间：20261118_033449
+[32mINFO    [0m conftest:conftest.py:90 [DEBUG] 截图成功: Tests_test_material_test_materialWorkCalendar.py, 文件路径: D:\PycharmProjects\APS\report\screenshots\Tests_test_material_test_materialWorkCalendar.py_20261118_033449_1794944089398.png
+[32mINFO    [0m conftest:conftest.py:117 🎬 录屏已在进行中，跳过启动: test_WorkCalendar_selectcodesuccess

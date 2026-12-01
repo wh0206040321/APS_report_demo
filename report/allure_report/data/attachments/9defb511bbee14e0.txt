@@ -1,0 +1,12 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_affairs_template_delsuccess
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="template-card__title"]/div[text()="测试事务模版1"]
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="template-card__title"]/div[text()="测试事务模版2"]
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="template-card__title"]/div[text()="测试事务模版3"]
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="template-card__title"]/div[text()="测试事务模版4"]
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="template-card__title"]/div[text()="测试事务模版5"]
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="template-card__title"]/div[text()="测试事务模版6"]
+[33mWARNING [0m root:base_page.py:183 ❌ 未找到元素：xpath = //div[@class="template-card__title"]/div[text()="测试事务模版6"]，等待超时 10s
+[33mWARNING [0m root:base_page.py:195 未配置 DEEPSEEK_API_KEY，跳过 AI 修复
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="template-card__title"]/div[text()="测试事务模版7"]
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //div[@class="template-card__title"]/div[contains(text(),"测试事务模版")]
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //div[@class="ivu-modal-content"]//div[text()=" 对不起,在处理您的请求期间,产生了一个服务器内部错误! "]

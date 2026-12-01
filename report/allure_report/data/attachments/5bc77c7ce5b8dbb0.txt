@@ -1,0 +1,128 @@
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：hongaoqing
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1234qweR
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-select-head-flex"]/input
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()="金属（演示）"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //button[contains(@class, "ivu-btn-primary")]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="计划管理"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="计划切换定义"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="生产特征2切换"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征2"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //tr[./td[2][.//span[text()="1测试生产特征2"]]]/td[2]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="删除"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征2"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[div[text()=" 生产特征2切换 "]]/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="生产特征3切换"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征3"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //tr[./td[2][.//span[text()="1测试生产特征3"]]]/td[2]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="删除"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征3"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[div[text()=" 生产特征3切换 "]]/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="生产特征4切换"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征4"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //tr[./td[2][.//span[text()="1测试生产特征4"]]]/td[2]
+[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
+[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="删除"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征4"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[div[text()=" 生产特征4切换 "]]/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="生产特征5切换"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征5"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //tr[./td[2][.//span[text()="1测试生产特征5"]]]/td[2]
+[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
+[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="删除"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征5"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[div[text()=" 生产特征5切换 "]]/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="生产特征6切换"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征6"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //tr[./td[2][.//span[text()="1测试生产特征6"]]]/td[2]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="删除"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征6"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[div[text()=" 生产特征6切换 "]]/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="生产特征7切换"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征7"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //tr[./td[2][.//span[text()="1测试生产特征7"]]]/td[2]
+[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
+[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="删除"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征7"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[div[text()=" 生产特征7切换 "]]/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="生产特征8切换"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征8"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //tr[./td[2][.//span[text()="1测试生产特征8"]]]/td[2]
+[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
+[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="删除"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征8"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[div[text()=" 生产特征8切换 "]]/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="生产特征9切换"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征9"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //tr[./td[2][.//span[text()="1测试生产特征9"]]]/td[2]
+[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
+[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="删除"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征9"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[div[text()=" 生产特征9切换 "]]/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="生产特征10切换"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征10"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //tr[./td[2][.//span[text()="1测试生产特征10"]]]/td[2]
+[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
+[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="删除"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-modal-confirm-footer"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //tr[./td[2][.//span[text()="1测试生产特征10"]]]/td[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[div[text()=" 生产特征10切换 "]]/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:driver_manager.py:56 🛑 已从实例池移除并关闭 driver：1946123565232
+[32mINFO    [0m root:test_deletestart.py:212 浏览器已关闭

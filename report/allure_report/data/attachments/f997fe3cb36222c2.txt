@@ -1,0 +1,14 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_tablesetting_setlayout
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[@class="vxe-table--header"]//tr/th[2])[1]//p
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = (//table[@class="vxe-table--header"]//tr/th[2])[1]//p
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li//span[text()="添加新布局"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：右键添加新布局
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[text()=" 显示设置 "])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = (//div[./div[text()="是否可见:"]])[1]/label/span
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[./div[text()="是否可见:"]])[1]/label/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="demo-drawer-footer"])[3]/button[2]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功

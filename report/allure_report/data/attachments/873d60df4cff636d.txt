@@ -1,0 +1,25 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_affairs_process_update6
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@id="tab-flow"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[@class="el-table__body"]//tr[td[3][div[text()="测试流程8"]]])[2]/td[last()]//span[text()="编辑"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="footer"]//span[text()="下一步"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="添加下一个事务 "]/i
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：添加事务模版
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="application__name"]/div[@class="name" and contains(text(),"添加事务模版")]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //div[@class="application__name"]/div[@class="name"]
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="application__item activated"]/div[@class="application__name"]/div[@class="name"]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="el-dialog__footer"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="footer"]//span[text()="保存"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="scroll-body"]/div[.//div[text()=" 事务管理 "]]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()=" 刷新"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@id="tab-flow"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = (//table[@class="el-table__body"])[1]//tr[td[3]/div[text()="测试流程8"]]//div[@class="flow-direction"]/div
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //div[@class="ivu-modal-content"]//div[text()=" 对不起,在处理您的请求期间,产生了一个服务器内部错误! "]

@@ -1,0 +1,34 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_synchronize_all_repeatimport
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()=" 数据导入 "]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[p[text()="数据导入方案名称"]]/following-sibling::div//input
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1同步导入1
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//tr[td[3]//span[text()="1同步导入1"]])[1]/td[2]/div/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = (//div[p[text()="计划单元"]]/following-sibling::div//input)[4]
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1测试计划单元标准
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //tr[td[3]//span[text()="1测试计划单元标准"]]/td[2]/div/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="同步"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[div[text()="将同步数据到目的计划单元, 是否继续?"]]/following-sibling::div//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //span[@title="金属（演示）"]
+[1m[31mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
+[33mWARNING [0m root:base_page.py:308 未配置 DEEPSEEK_API_KEY，跳过 AI 修复
+[32mINFO    [0m conftest:conftest.py:117 🎬 录屏已在进行中，跳过启动: test_synchronize_all_repeatimport
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()=" 数据导入 "]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[p[text()="数据导入方案名称"]]/following-sibling::div//input
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1同步导入1
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//tr[td[3]//span[text()="1同步导入1"]])[1]/td[2]/div/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = (//div[p[text()="计划单元"]]/following-sibling::div//input)[4]
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1测试计划单元标准
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //tr[td[3]//span[text()="1测试计划单元标准"]]/td[2]/div/span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="同步"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[div[text()="将同步数据到目的计划单元, 是否继续?"]]/following-sibling::div//span[text()="确定"]
+[1m[31mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
+[33mWARNING [0m root:base_page.py:308 未配置 DEEPSEEK_API_KEY，跳过 AI 修复

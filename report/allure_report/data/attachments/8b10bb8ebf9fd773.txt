@@ -1,0 +1,48 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_master_addsuccess1
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="新增"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //span[text()=" 物料代码： "]/parent::div//i
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[@class="vxe-table--body"]//tr[2]/td[2])[last()]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="vxe-modal--footer"]//span[text()="确定"])[2]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //span[text()=" 物料代码： "]/parent::div//input
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //table[@class="vxe-table--body"]//tr[1]/td[3]//input[@placeholder="请选择"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="vxe-select-option--wrapper"])[1]/div[4]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//button[@class="m-b-10 ivu-btn ivu-btn-default"])[5]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[.//div[@class="vxe-input type--number size--mini"]])[2]//tr[1]/td[2]//i
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[.//span[@class="vxe-cell--label"]])[2]//tr[4]/td[2]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="vxe-modal--footer"]//span[text()="确定"])[2]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：65
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[.//div[text()=" 使用指令 "] and @class="ivu-tabs-nav"]//div[text()=" 使用指令 "]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[text()="新增工艺产能"])[2]/parent::div//i[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[.//div[@class="vxe-input type--text size--mini is--controls"]])[3]//tr[1]/td[5]//i
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //tr[1]/td//span[@class="vxe-cell--checkbox"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="h-40px flex-justify-end flex-align-items-end b-t-s-d9e3f3"])[3]/button[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：2pm
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//div[@class="h-40px flex-justify-end flex-align-items-end b-t-s-d9e3f3"])[1]/button[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //tr[.//span[text()="A"]]/td[2]//span[text()="A"]
+[32mINFO    [0m conftest:conftest.py:117 🎬 录屏已在进行中，跳过启动: test_master_addsuccess1
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="新增"]
+[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
+[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //span[text()=" 物料代码： "]/parent::div//i
+[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
+[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[@class="vxe-table--body"]//tr[2]/td[2])[last()]
+[1m[31mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
+[33mWARNING [0m root:base_page.py:308 未配置 DEEPSEEK_API_KEY，跳过 AI 修复

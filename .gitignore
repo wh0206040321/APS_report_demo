@@ -13,3 +13,13 @@ Tests/test_items/report/allure_results/
 
 # Pytest 缓存
 .pytest_cache/
+
+# Allure附件
+docs/data/attachments/
+
+# Allure视频
+*.mp4
+*.webm
+
+# Playwright视频
+report/videos/

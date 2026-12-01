@@ -1,0 +1,100 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_role_addtestdata
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="flex-alignItems-center background-ffffff h-36px w-b-100 m-l-12 toolbar-container"]//p[text()="新增"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[33mWARNING [0m root:base_page.py:376 输入失败：Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6d419fe35
+	0x7ff6d419fe90
+	0x7ff6d3f2139d
+	0x7ff6d3f79d8e
+	0x7ff6d3f7a09c
+	0x7ff6d3fce8d7
+	0x7ff6d3fcb61b
+	0x7ff6d3f6ac6d
+	0x7ff6d3f6bae3
+	0x7ff6d446a10d
+	0x7ff6d446448a
+	0x7ff6d4485157
+	0x7ff6d41ba81e
+	0x7ff6d41c262f
+	0x7ff6d41a9324
+	0x7ff6d41a94df
+	0x7ff6d418ee88
+	0x7ff87db97374
+	0x7ff87dffcc91
+
+[33mWARNING [0m root:base_page.py:376 输入失败：Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6d419fe35
+	0x7ff6d419fe90
+	0x7ff6d3f2139d
+	0x7ff6d3f79d8e
+	0x7ff6d3f7a09c
+	0x7ff6d3fce8d7
+	0x7ff6d3fcb61b
+	0x7ff6d3f6ac6d
+	0x7ff6d3f6bae3
+	0x7ff6d446a10d
+	0x7ff6d446448a
+	0x7ff6d4485157
+	0x7ff6d41ba81e
+	0x7ff6d41c262f
+	0x7ff6d41a9324
+	0x7ff6d41a94df
+	0x7ff6d418ee88
+	0x7ff87db97374
+	0x7ff87dffcc91
+
+[33mWARNING [0m root:base_page.py:384 未配置 DEEPSEEK_API_KEY，跳过 AI 修复
+[33mWARNING [0m root:base_page.py:376 输入失败：Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6d419fe35
+	0x7ff6d419fe90
+	0x7ff6d3f2139d
+	0x7ff6d3f79d8e
+	0x7ff6d3f7a09c
+	0x7ff6d3fce8d7
+	0x7ff6d3fcb61b
+	0x7ff6d3f6ac6d
+	0x7ff6d3f6bae3
+	0x7ff6d446a10d
+	0x7ff6d446448a
+	0x7ff6d4485157
+	0x7ff6d41ba81e
+	0x7ff6d41c262f
+	0x7ff6d41a9324
+	0x7ff6d41a94df
+	0x7ff6d418ee88
+	0x7ff87db97374
+	0x7ff87dffcc91
+
+[33mWARNING [0m root:base_page.py:376 输入失败：Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6d419fe35
+	0x7ff6d419fe90
+	0x7ff6d3f2139d
+	0x7ff6d3f79d8e
+	0x7ff6d3f7a09c
+	0x7ff6d3fce8d7
+	0x7ff6d3fcb61b
+	0x7ff6d3f6ac6d
+	0x7ff6d3f6bae3
+	0x7ff6d446a10d
+	0x7ff6d446448a
+	0x7ff6d4485157
+	0x7ff6d41ba81e
+	0x7ff6d41c262f
+	0x7ff6d41a9324
+	0x7ff6d41a94df
+	0x7ff6d418ee88
+	0x7ff87db97374
+	0x7ff87dffcc91
+
+[33mWARNING [0m root:base_page.py:384 未配置 DEEPSEEK_API_KEY，跳过 AI 修复
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[label[text()="计划单元名称"]]//div[@class="ivu-select-selection"]
+[1m[31mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
+[33mWARNING [0m root:base_page.py:308 未配置 DEEPSEEK_API_KEY，跳过 AI 修复

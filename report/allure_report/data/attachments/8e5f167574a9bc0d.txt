@@ -1,0 +1,10 @@
+[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_orderPreOccupiedMaterials_refreshsuccess
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //span[text()=" 需求来源编码"]/ancestor::div[3]//span//span//span
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="filterInput"]//following-sibling::label
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="filter-btn-bar"]/button
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //p[text()="刷新"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //div[@class="ivu-modal-content"]//div[text()=" 对不起,在处理您的请求期间,产生了一个服务器内部错误! "]
