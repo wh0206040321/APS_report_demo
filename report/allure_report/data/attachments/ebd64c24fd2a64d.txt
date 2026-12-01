@@ -1,7 +1,0 @@
-[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_master_ctrlI
-[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //table[@class="vxe-table--body"]//tr[2]//td[2]
-[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
-[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
-[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//table[@class="vxe-table--body"]//tr[1]/td[2])[2]
-[1m[31mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
-[33mWARNING [0m root:base_page.py:308 未配置 DEEPSEEK_API_KEY，跳过 AI 修复

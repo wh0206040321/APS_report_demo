@@ -1,6 +1,0 @@
-[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_user_t4
-[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[div[p[text()="用户代码"]]]//input
-[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1user2
-[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //table[@class="vxe-table--body"]//tr/td[2]//span[text()="1user2"]
-[1m[31mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
-[33mWARNING [0m root:base_page.py:308 未配置 DEEPSEEK_API_KEY，跳过 AI 修复

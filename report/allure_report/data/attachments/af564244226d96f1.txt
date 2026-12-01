@@ -1,2 +1,0 @@
-[32mINFO    [0m conftest:conftest.py:113 🎬 测试开始，启动录屏: test_master_shiftdel
-[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[@class="scroll-body"]/div[.//div[text()=" 工艺产能 "]]
