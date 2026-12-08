@@ -1,0 +1,2 @@
+[32mINFO    [0m conftest:conftest.py:125 🎬 测试开始，启动录屏: test_materialsched_requirements_sorting2
+[32mINFO    [0m conftest:conftest.py:129 🎬 录屏已在进行中，跳过启动: test_materialsched_requirements_sorting2

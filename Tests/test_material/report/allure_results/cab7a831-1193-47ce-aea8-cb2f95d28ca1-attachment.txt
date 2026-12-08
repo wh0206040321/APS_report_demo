@@ -1,0 +1,84 @@
+[32mINFO    [0m conftest:conftest.py:125 🎬 测试开始，启动录屏: test_materialsched_requirements_sorting1
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //ul[@visible="visible"]//ul//span[text()="排产方案(订单级)复制"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //span[text()="属性设置"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="标准需求表数据排序 "]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-add"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = (//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"])[1]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="BOM版本"]
+[31m[1mERROR   [0m root:base_page.py:281 ❌ 元素未在 10 秒内变为可点击
+[32mINFO    [0m httpx:_client.py:1025 HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 402 Payment Required"
+[31m[1mERROR   [0m root:base_page.py:348 AI 修复失败：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: c639aab2-4d6f-4c20-8189-ffd9eadab19c)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'invalid_request_error'}}
+[32mINFO    [0m conftest:conftest.py:129 🎬 录屏已在进行中，跳过启动: test_materialsched_requirements_sorting1
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //ul[@visible="visible"]//ul//span[text()="排产方案(订单级)复制"]
+[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
+[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //span[text()="属性设置"]
+[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
+[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="标准需求表数据排序 "]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]
+[33mWARNING [0m root:base_page.py:263 ⚠️ 原生点击被拦截，尝试使用 JS 点击
+[32mINFO    [0m root:base_page.py:266 ✅ JS 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-md-add"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = (//div[text()="排序规则"]/ancestor::div[@class="vxe-modal--box"]//input[@class="vxe-input--inner"])[1]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="BOM版本"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="降序"]
+[33mWARNING [0m root:base_page.py:287 点击失败：Message: element not interactable
+  (Session info: chrome=137.0.7151.69)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7657f6f65+78965]
+	GetHandleVerifier [0x0x7ff7657f6fc0+79056]
+	(No symbol) [0x0x7ff765589c0c]
+	(No symbol) [0x0x7ff7655e17fd]
+	(No symbol) [0x0x7ff7655d3635]
+	(No symbol) [0x0x7ff76560866a]
+	(No symbol) [0x0x7ff7655d2b56]
+	(No symbol) [0x0x7ff765608880]
+	(No symbol) [0x0x7ff765630dbe]
+	(No symbol) [0x0x7ff765608443]
+	(No symbol) [0x0x7ff7655d1311]
+	(No symbol) [0x0x7ff7655d20a3]
+	GetHandleVerifier [0x0x7ff765aae26d+2926461]
+	GetHandleVerifier [0x0x7ff765aa8993+2903715]
+	GetHandleVerifier [0x0x7ff765ac6aed+3026941]
+	GetHandleVerifier [0x0x7ff7658116fe+187406]
+	GetHandleVerifier [0x0x7ff7658196ef+220159]
+	GetHandleVerifier [0x0x7ff7657ffaf4+114692]
+	GetHandleVerifier [0x0x7ff7657ffca9+115129]
+	GetHandleVerifier [0x0x7ff7657e64d8+10728]
+	BaseThreadInitThunk [0x0x7ff932c07374+20]
+	RtlUserThreadStart [0x0x7ff9332fcc91+33]
+
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="降序"]
+[33mWARNING [0m root:base_page.py:287 点击失败：Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=137.0.7151.69)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7657f6f65+78965]
+	GetHandleVerifier [0x0x7ff7657f6fc0+79056]
+	(No symbol) [0x0x7ff765589dda]
+	(No symbol) [0x0x7ff765575bc5]
+	(No symbol) [0x0x7ff76559ac04]
+	(No symbol) [0x0x7ff765610195]
+	(No symbol) [0x0x7ff7656306cd]
+	(No symbol) [0x0x7ff765608443]
+	(No symbol) [0x0x7ff7655d1311]
+	(No symbol) [0x0x7ff7655d20a3]
+	GetHandleVerifier [0x0x7ff765aae26d+2926461]
+	GetHandleVerifier [0x0x7ff765aa8993+2903715]
+	GetHandleVerifier [0x0x7ff765ac6aed+3026941]
+	GetHandleVerifier [0x0x7ff7658116fe+187406]
+	GetHandleVerifier [0x0x7ff7658196ef+220159]
+	GetHandleVerifier [0x0x7ff7657ffaf4+114692]
+	GetHandleVerifier [0x0x7ff7657ffca9+115129]
+	GetHandleVerifier [0x0x7ff7657e64d8+10728]
+	BaseThreadInitThunk [0x0x7ff932c07374+20]
+	RtlUserThreadStart [0x0x7ff9332fcc91+33]
+
+[32mINFO    [0m httpx:_client.py:1025 HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 402 Payment Required"
+[31m[1mERROR   [0m root:base_page.py:348 AI 修复失败：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 2a3b3966-b9ec-45a7-84b9-f5b727405851)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'invalid_request_error'}}
