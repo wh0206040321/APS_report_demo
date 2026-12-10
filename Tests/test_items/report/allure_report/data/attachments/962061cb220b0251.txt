@@ -1,0 +1,41 @@
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：admin
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：1234@Sys
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-select-head-flex"]/input
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[text()="金属（演示）"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //label[.//span[text()="记住登录状态"]]//input[@type="checkbox"]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //button[contains(@class, "ivu-btn-primary")]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="计划管理"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="计划基础数据"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="物品"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //span[text()="1测试A"]
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //span[text()="1测试B"]
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //span[text()="1测试C"]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="工艺产能"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //tr[.//span[text()="1测试C"]]/td[2]//span[text()="1测试C"]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="计划业务数据"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="制造订单"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //span[text()="1测试C订单"]
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //span[text()="1测试C订单"]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="计划运行"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="计算工作台"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //li[div/div/span[text()="计算工作台"]]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //li[div/div/span[text()="计算工作台"]]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = (//span[text()="计划计算"])[1]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //button[@class="m-l-10 ivu-btn ivu-btn-primary"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //div[@class="ivu-modal-content"]//div[text()=" 对不起,在处理您的请求期间,产生了一个服务器内部错误! "]
+[32mINFO    [0m root:driver_manager.py:56 🛑 已从实例池移除并关闭 driver：3061390650784
+[32mINFO    [0m root:test_start.py:331 浏览器已关闭

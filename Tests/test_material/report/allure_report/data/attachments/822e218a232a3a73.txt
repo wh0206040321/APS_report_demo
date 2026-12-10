@@ -1,0 +1,25 @@
+[32mINFO    [0m conftest:conftest.py:124 🎬 测试开始，启动录屏: test_materialsched_complete_indicator_output2
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="用户自定义指标项输出 "]/following-sibling::div//i[@class="ivu-icon ivu-icon-md-albums"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="tabsdiv"]//div[text()=" 测试1 "]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="齐套指标输出设定"]/ancestor::div[@class="vxe-modal--box"]//i[@class="ivu-icon ivu-icon-ios-create"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:372 ✅ 输入成功：测试2
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="物料属性-修改"]/ancestor::div[@class="vxe-modal--box"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="齐套指标输出设定"]/ancestor::div[@class="vxe-modal--box"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[div[text()="用户自定义指标项输出 "]]/div[2]
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[text()="属性设置"]/ancestor::div[@class="vxe-modal--box"]//span[text()="确定"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //button[./span[text()="保存设置"]]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //ul[@visible="visible"]//ul//span[text()="排产方案(订单级)复制"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //span[text()="属性设置"]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:249 点击元素：By = xpath, Value = //div[@class="ivu-tabs-bar"]//div[text()=" 齐套指标输出 "]
+[32mINFO    [0m root:base_page.py:258 ✅ 点击成功
+[32mINFO    [0m root:base_page.py:175 查找元素：xpath = //div[div[text()="用户自定义指标项输出 "]]/div[2]
+[32mINFO    [0m root:base_page.py:231 查找元素：xpath = //div[@class="ivu-modal-content"]//div[text()=" 对不起,在处理您的请求期间,产生了一个服务器内部错误! "]
